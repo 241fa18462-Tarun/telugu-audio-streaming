@@ -1,0 +1,52 @@
+{
+  "metas": [
+    {
+      "id": "tt14536120",
+      "type": "series",
+      "name": "The Family Man",
+      "poster": "https://images.metahub.space/poster/medium/tt14536120/img",
+      "genres": [
+        "Action",
+        "Drama",
+        "Thriller"
+      ],
+      "description": "Telugu Audio Only"
+    },
+    {
+      "id": "tt15477488",
+      "type": "series",
+      "name": "Farzi",
+      "poster": "https://images.metahub.space/poster/medium/tt15477488/img",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "description": "Telugu Audio Only"
+    },
+    {
+      "id": "tt21105674",
+      "type": "series",
+      "name": "Rana Naidu",
+      "poster": "https://images.metahub.space/poster/medium/tt21105674/img",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "description": "Telugu Audio Only"
+    },
+    {
+      "id": "tt11092488",
+      "type": "series",
+      "name": "Solo Leveling",
+      "poster": "https://images.metahub.space/poster/medium/tt11092488/img",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy"
+      ],
+      "description": "Telugu Audio Only"
+    }
+  ]
+}

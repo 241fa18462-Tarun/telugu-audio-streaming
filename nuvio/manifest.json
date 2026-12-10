@@ -1,12 +1,40 @@
 {
+    "id": "org.telugu.audio.only.nuvio",
     "manifestVersion": 1,
-    "name": "Telugu Audio Only Nuvio Repo",
+    "name": "Telugu Audio Only",
     "version": "1.1.0",
-    "description": "Curated Nuvio provider repository for Telugu (te) audio only.",
+    "description": "Telugu (te) audio only Nuvio plugins and catalog addon.",
+    "logo": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/MoviesDrive.png",
     "defaultLanguage": "te",
     "preferredLanguages": [
         "te"
     ],
+    "resources": [
+        "catalog"
+    ],
+    "types": [
+        "movie",
+        "series"
+    ],
+    "idPrefixes": [
+        "tt"
+    ],
+    "catalogs": [
+        {
+            "type": "movie",
+            "id": "telugu-only-movies",
+            "name": "Telugu Audio Only Movies"
+        },
+        {
+            "type": "series",
+            "id": "telugu-only-series",
+            "name": "Telugu Audio Only Series"
+        }
+    ],
+    "behaviorHints": {
+        "configurable": false,
+        "configurationRequired": false
+    },
     "scrapers": [
         {
             "id": "mallumv",

@@ -1,0 +1,94 @@
+{
+  "metas": [
+    {
+      "id": "tt8178634",
+      "type": "movie",
+      "name": "RRR",
+      "poster": "https://images.metahub.space/poster/medium/tt8178634/img",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "description": "Telugu Audio Only"
+    },
+    {
+      "id": "tt12735488",
+      "type": "movie",
+      "name": "Kalki 2898 AD",
+      "poster": "https://images.metahub.space/poster/medium/tt12735488/img",
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "description": "Telugu Audio Only"
+    },
+    {
+      "id": "tt9389998",
+      "type": "movie",
+      "name": "Pushpa: The Rise",
+      "poster": "https://images.metahub.space/poster/medium/tt9389998/img",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "description": "Telugu Audio Only"
+    },
+    {
+      "id": "tt13927994",
+      "type": "movie",
+      "name": "Salaar: Part 1 - Ceasefire",
+      "poster": "https://images.metahub.space/poster/medium/tt13927994/img",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "description": "Telugu Audio Only"
+    },
+    {
+      "id": "tt2631186",
+      "type": "movie",
+      "name": "Baahubali: The Beginning",
+      "poster": "https://images.metahub.space/poster/medium/tt2631186/img",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "description": "Telugu Audio Only"
+    },
+    {
+      "id": "tt4849438",
+      "type": "movie",
+      "name": "Baahubali 2: The Conclusion",
+      "poster": "https://images.metahub.space/poster/medium/tt4849438/img",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "description": "Telugu Audio Only"
+    },
+    {
+      "id": "tt15433956",
+      "type": "movie",
+      "name": "Hanu-Man",
+      "poster": "https://images.metahub.space/poster/medium/tt15433956/img",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "description": "Telugu Audio Only"
+    },
+    {
+      "id": "tt11821912",
+      "type": "movie",
+      "name": "Devara: Part 1",
+      "poster": "https://images.metahub.space/poster/medium/tt11821912/img",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "description": "Telugu Audio Only"
+    }
+  ]
+}
