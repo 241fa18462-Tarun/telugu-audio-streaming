@@ -1,5 +1,8 @@
 {
   "name": "Telugu #1 & Multi-Audio Dubbed Stremio / Nuvio Addon Config",
+  "stremioAddonManifest": "https://raw.githubusercontent.com/241fa18462-Tarun/telugu-audio-streaming/main/stremio/manifest.json",
+  "nuvioPluginManifest": "https://raw.githubusercontent.com/241fa18462-Tarun/telugu-audio-streaming/main/nuvio/manifest.json",
+  "cloudstreamRepo": "https://raw.githubusercontent.com/241fa18462-Tarun/telugu-audio-streaming/main/cloudstream/repo.json",
   "audioPreferences": {
     "primaryLanguage": "te",
     "languagePriority": [
@@ -13,18 +16,30 @@
     ],
     "includeMultiAudio": true,
     "includeDualAudio": true,
+    "includeAllAudio": true,
+    "excludeLanguages": [],
     "aiostreamsSortOrder": [
       "language:telugu",
       "regex:(?i)\\b(telugu|tel|\\bte\\b)\\b",
       "regex:(?i)\\b(multi[-\\s]?audio|dual[-\\s]?audio|multi[-\\s]?lang)\\b",
       "language:hindi",
       "language:tamil",
+      "language:malayalam",
+      "language:kannada",
       "language:english",
+      "language:japanese",
       "resolution",
       "quality"
     ]
   },
   "catalogAddons": [
+    {
+      "name": "Telugu & Multi-Audio Hub (Repo Addon)",
+      "type": "catalog",
+      "manifestUrl": "https://raw.githubusercontent.com/241fa18462-Tarun/telugu-audio-streaming/main/stremio/manifest.json",
+      "languages": ["te", "hi", "ta", "ml", "kn", "en", "ja"],
+      "notes": "Static Stremio/Nuvio catalog addon hosted directly in this repository"
+    },
     {
       "name": "IndiaStreams",
       "type": "catalog",
@@ -38,39 +53,43 @@
       "repoUrl": "https://github.com/gauthumj/Stremio-South-Indian-Movies-Addon",
       "languages": ["te", "ta", "ml"],
       "notes": "Dedicated TMDB catalog for Telugu, Tamil, and Malayalam movies and shows"
-    },
-    {
-      "name": "TFI Movies (YouTube Catalog)",
-      "type": "catalog",
-      "configureUrl": "https://vercel.app",
-      "languages": ["te"],
-      "notes": "1,200+ official full-length Telugu and Telugu-dubbed films hosted on YouTube"
     }
   ],
   "streamAddons": [
     {
       "name": "AIOStreams (ElfHosted)",
       "type": "wrapper-filter",
-      "configureUrl": "https://elfhosted.com",
+      "manifestUrl": "https://aiostreams.elfhosted.com/manifest.json",
+      "configureUrl": "https://aiostreams.elfhosted.com/configure",
       "wraps": ["Torrentio", "MediaFusion", "Comet", "WebStreamr"],
-      "notes": "Set Preferred Languages = Telugu first, followed by Multi-Audio, Hindi, Tamil, English; never exclude multi-audio so dubbed packs still appear"
+      "notes": "Set Preferred Languages = Telugu first, followed by Multi-Audio, Hindi, Tamil, Malayalam, Kannada, English, Japanese; never exclude other audio so all dubbed packs appear"
+    },
+    {
+      "name": "Torrentio",
+      "type": "streams",
+      "manifestUrl": "https://torrentio.strem.fun/manifest.json",
+      "configureUrl": "https://torrentio.strem.fun/configure",
+      "notes": "Enable all audio languages and prioritize Telugu / Multi-Audio in sorting"
     },
     {
       "name": "MediaFusion (ElfHosted)",
       "type": "streams-catalog",
-      "configureUrl": "https://elfhosted.com",
+      "manifestUrl": "https://mediafusion.elfhosted.com/manifest.json",
+      "configureUrl": "https://mediafusion.elfhosted.com/configure",
       "notes": "Enable Telugu + Indian/South Indian catalogs and multi-audio streams in configuration before clicking Install"
     },
     {
       "name": "Comet (ElfHosted)",
       "type": "streams",
-      "configureUrl": "https://elfhosted.com",
-      "notes": "Set Telugu as #1 preferred language and keep Multi-Audio enabled"
+      "manifestUrl": "https://comet.elfhosted.com/manifest.json",
+      "configureUrl": "https://comet.elfhosted.com/configure",
+      "notes": "Set Telugu as #1 preferred language and keep Multi-Audio and all other languages enabled"
     },
     {
       "name": "WebStreamr",
       "type": "direct-http",
-      "configureUrl": "https://hayd.uk",
+      "manifestUrl": "https://webstreamr.hayd.uk/manifest.json",
+      "configureUrl": "https://webstreamr.hayd.uk/configure",
       "notes": "Direct .mp4 / .m3u8 HTTP links including multi-audio Indian servers"
     }
   ]

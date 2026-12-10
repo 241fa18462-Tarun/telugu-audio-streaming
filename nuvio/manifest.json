@@ -1,704 +1,776 @@
 {
-    "manifestVersion":  1,
-    "name":  "Telugu #1 \u0026 Multi-Audio Dubbed Nuvio Repo",
-    "version":  "1.1.0",
-    "description":  "Curated Nuvio provider repository with Telugu (te) as #1 audio preference across all multi-language dubbed movies, series, and anime.",
-    "defaultLanguage":  "te",
-    "preferredLanguages":  [
-                               "te",
-                               "hi",
-                               "ta",
-                               "ml",
-                               "kn",
-                               "en",
-                               "ja"
-                           ],
-    "scrapers":  [
-                     {
-                         "id":  "mallumv",
-                         "name":  "MalluMV",
-                         "description":  "MalluMV direct links with support for Tamil, Telugu, Hindi, Malayalam, and Kannada movies",
-                         "version":  "1.0.1",
-                         "author":  "Nuvio Team",
-                         "supportedTypes":  [
-                                                "movie"
-                                            ],
-                         "filename":  "providers/mallumv.js",
-                         "enabled":  true,
-                         "formats":  [
-                                         "mkv",
-                                         "mp4"
-                                     ],
-                         "logo":  "https://mallumv.life/favicon.ico",
-                         "contentLanguage":  [
-                                                 "te",
-                                                 "ta",
-                                                 "hi",
-                                                 "ml",
-                                                 "kn",
-                                                 "en"
-                                             ]
-                     },
-                     {
-                         "id":  "moviebox",
-                         "name":  "MovieBox",
-                         "description":  "MovieBox streaming with multiple language support (DASH + MP4)",
-                         "version":  "1.1.0",
-                         "author":  "Nuvio Team",
-                         "supportedTypes":  [
-                                                "movie",
-                                                "tv"
-                                            ],
-                         "filename":  "providers/moviebox.js",
-                         "enabled":  true,
-                         "formats":  [
-                                         "mp4",
-                                         "mpd"
-                                     ],
-                         "logo":  "https://moviebox.ph/favicon.ico",
-                         "contentLanguage":  [
-                                                 "te",
-                                                 "en",
-                                                 "hi",
-                                                 "ta"
-                                             ]
-                     },
-                     {
-                         "id":  "movieblast",
-                         "name":  "MovieBlast",
-                         "description":  "Direct links via MovieBlast API with multi-language support",
-                         "version":  "1.0.0",
-                         "author":  "Nuvio Team",
-                         "supportedTypes":  [
-                                                "movie",
-                                                "tv"
-                                            ],
-                         "filename":  "providers/movieblast.js",
-                         "enabled":  true,
-                         "formats":  [
-                                         "mp4",
-                                         "mkv"
-                                     ],
-                         "logo":  "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/movieblast.png",
-                         "contentLanguage":  [
-                                                 "te",
-                                                 "hi",
-                                                 "en",
-                                                 "ta"
-                                             ]
-                     },
-                     {
-                         "id":  "netmirror",
-                         "name":  "NetMirror",
-                         "description":  "Streaming links from netmirror. Automatically disabled on iOS due to compatibility issues.",
-                         "version":  "1.0.3",
-                         "author":  "Nuvio Team",
-                         "supportedTypes":  [
-                                                "movie",
-                                                "tv"
-                                            ],
-                         "filename":  "providers/netmirror.js",
-                         "enabled":  true,
-                         "hasSettings":  true,
-                         "logo":  "https://net22.cc/favicon.ico",
-                         "contentLanguage":  [
-                                                 "te",
-                                                 "en",
-                                                 "hi",
-                                                 "ta"
-                                             ],
-                         "disabledPlatforms":  [
-                                                   "ios"
-                                               ],
-                         "supportsExternalPlayer":  false
-                     },
-                     {
-                         "id":  "cinemacity",
-                         "name":  "CinemaCity",
-                         "description":  "CinemaCity (Multi-Language)",
-                         "version":  "1.0.0",
-                         "author":  "Nuvio Team",
-                         "supportedTypes":  [
-                                                "movie",
-                                                "tv"
-                                            ],
-                         "filename":  "providers/cinemacity.js",
-                         "enabled":  true,
-                         "formats":  [
-                                         "mp4"
-                                     ],
-                         "logo":  "https://www.google.com/s2/favicons?domain=cinema-city.pl\u0026sz=128",
-                         "contentLanguage":  [
-                                                 "te",
-                                                 "en",
-                                                 "hi",
-                                                 "ta",
-                                                 "id",
-                                                 "pl",
-                                                 "ar"
-                                             ]
-                     },
-                     {
-                         "id":  "castle",
-                         "name":  "Castle",
-                         "description":  "Multi Lang provider",
-                         "version":  "1.0.0",
-                         "author":  "Nuvio Team",
-                         "supportedTypes":  [
-                                                "movie",
-                                                "tv"
-                                            ],
-                         "filename":  "providers/castle.js",
-                         "enabled":  true,
-                         "formats":  [
-                                         "mp4",
-                                         "m3u8"
-                                     ],
-                         "logo":  "https://static.hbayy.com/simple-blog-13/prod/_nuxt/big-logo.DESZ4mBj.png",
-                         "contentLanguage":  [
-                                                 "te",
-                                                 "en",
-                                                 "hi",
-                                                 "ta",
-                                                 "ml",
-                                                 "kn"
-                                             ]
-                     },
-                     {
-                         "id":  "allmovieland",
-                         "name":  "AllMovieLand",
-                         "description":  "AllMovieLand streaming provider with multi-language support",
-                         "version":  "1.0.0",
-                         "author":  "Nuvio Team",
-                         "supportedTypes":  [
-                                                "movie",
-                                                "tv"
-                                            ],
-                         "filename":  "providers/allmovieland.js",
-                         "enabled":  true,
-                         "formats":  [
-                                         "m3u8"
-                                     ],
-                         "logo":  "https://www.google.com/s2/favicons?domain=allmovieland.one\u0026sz=128",
-                         "contentLanguage":  [
-                                                 "te",
-                                                 "en",
-                                                 "hi",
-                                                 "ta"
-                                             ]
-                     },
-                     {
-                         "id":  "streamflix",
-                         "name":  "StreamFlix",
-                         "description":  "Direct links via StreamFlix API",
-                         "version":  "1.0.0",
-                         "author":  "Nuvio Team",
-                         "supportedTypes":  [
-                                                "movie",
-                                                "tv"
-                                            ],
-                         "filename":  "providers/streamflix.js",
-                         "enabled":  true,
-                         "formats":  [
-                                         "mkv"
-                                     ],
-                         "logo":  "https://streamflix.app/assets/images/logo-text-148x72.png",
-                         "contentLanguage":  [
-                                                 "te",
-                                                 "en",
-                                                 "hi",
-                                                 "ta"
-                                             ]
-                     },
-                     {
-                         "id":  "uhdmovies",
-                         "name":  "UHDMovies",
-                         "description":  "UHD Movies streaming with multiple resolution",
-                         "version":  "1.2.0",
-                         "author":  "Nuvio Team",
-                         "supportedTypes":  [
-                                                "movie",
-                                                "tv"
-                                            ],
-                         "filename":  "providers/uhdmovies.js",
-                         "enabled":  true,
-                         "formats":  [
-                                         "mkv"
-                                     ],
-                         "logo":  "https://www.google.com/s2/favicons?domain=uhdmovies.pink\u0026sz=128",
-                         "contentLanguage":  [
-                                                 "te",
-                                                 "en",
-                                                 "hi",
-                                                 "ta"
-                                             ]
-                     },
-                     {
-                         "id":  "moviesmod",
-                         "name":  "MoviesMod",
-                         "description":  "Movie and TV show streams from MoviesMod with multiple quality options",
-                         "version":  "1.0.1",
-                         "author":  "Nuvio Team",
-                         "supportedTypes":  [
-                                                "movie",
-                                                "tv"
-                                            ],
-                         "filename":  "providers/moviesmod.js",
-                         "enabled":  true,
-                         "formats":  [
-                                         "mkv"
-                                     ],
-                         "logo":  "https://www.google.com/s2/favicons?domain=moviesmod.farm\u0026sz=128",
-                         "contentLanguage":  [
-                                                 "te",
-                                                 "en",
-                                                 "hi",
-                                                 "ta"
-                                             ]
-                     },
-                     {
-                         "id":  "dooflix",
-                         "name":  "DooFlix",
-                         "description":  "Fast streaming provider with direct TMDB integration",
-                         "version":  "1.0.0",
-                         "author":  "Nuvio Team",
-                         "supportedTypes":  [
-                                                "movie",
-                                                "tv"
-                                            ],
-                         "filename":  "providers/dooflix.js",
-                         "enabled":  true,
-                         "formats":  [
-                                         "m3u8"
-                                     ],
-                         "logo":  "https://www.google.com/s2/favicons?domain=dooflix.org\u0026sz=128",
-                         "contentLanguage":  [
-                                                 "te",
-                                                 "en",
-                                                 "hi",
-                                                 "ta"
-                                             ]
-                     },
-                     {
-                         "id":  "showbox",
-                         "name":  "ShowBox",
-                         "description":  "ShowBox streaming with multiple quality options and versions",
-                         "version":  "1.0.0",
-                         "author":  "Nuvio Team",
-                         "supportedTypes":  [
-                                                "movie",
-                                                "tv"
-                                            ],
-                         "filename":  "providers/showbox.js",
-                         "enabled":  true,
-                         "hasSettings":  true,
-                         "formats":  [
-                                         "mp4",
-                                         "mkv"
-                                     ],
-                         "logo":  "https://raw.githubusercontent.com/tapframe/nuvio-providers/main/Assets/Logo-2.png",
-                         "contentLanguage":  [
-                                                 "te",
-                                                 "en",
-                                                 "hi",
-                                                 "ta"
-                                             ]
-                     },
-                     {
-                         "id":  "anizone",
-                         "name":  "AniZone",
-                         "description":  "AniZone high-quality anime streaming with multi-audio and soft subtitles",
-                         "version":  "1.0.0",
-                         "author":  "Nuvio Team",
-                         "supportedTypes":  [
-                                                "movie",
-                                                "tv"
-                                            ],
-                         "filename":  "providers/anizone.js",
-                         "enabled":  true,
-                         "formats":  [
-                                         "m3u8"
-                                     ],
-                         "logo":  "https://anizone.to/favicon.ico",
-                         "contentLanguage":  [
-                                                 "te",
-                                                 "en",
-                                                 "hi",
-                                                 "ta"
-                                             ]
-                     },
-                     {
-                         "id":  "animepahe",
-                         "name":  "AnimePahe",
-                         "description":  "AnimePahe (Sub/Dub)",
-                         "version":  "1.0.1",
-                         "author":  "Nuvio Team",
-                         "supportedTypes":  [
-                                                "movie",
-                                                "tv"
-                                            ],
-                         "filename":  "providers/animepahe.js",
-                         "enabled":  true,
-                         "hasSettings":  true,
-                         "formats":  [
-                                         "m3u8"
-                                     ],
-                         "logo":  "https://www.google.com/s2/favicons?domain=animepahe.ru\u0026sz=128",
-                         "contentLanguage":  [
-                                                 "te",
-                                                 "en",
-                                                 "hi",
-                                                 "ta"
-                                             ]
-                     },
-                     {
-                         "id":  "hianime",
-                         "name":  "HiAnime",
-                         "description":  "HiAnime multi-server anime streaming with real-time mapping and subtitles",
-                         "version":  "1.0.0",
-                         "author":  "Nuvio Team",
-                         "supportedTypes":  [
-                                                "movie",
-                                                "tv"
-                                            ],
-                         "filename":  "providers/hianime.js",
-                         "enabled":  true,
-                         "hasSettings":  true,
-                         "formats":  [
-                                         "m3u8"
-                                     ],
-                         "logo":  "https://www.google.com/s2/favicons?domain=hianime.to\u0026sz=128",
-                         "contentLanguage":  [
-                                                 "te",
-                                                 "en",
-                                                 "hi",
-                                                 "ta"
-                                             ]
-                     },
-                     {
-                         "id":  "vidnest-anime",
-                         "name":  "VidnestAnime",
-                         "description":  "Vidnest anime streaming with TMDB→AniList mapping and 5 servers (hindi, satoru, miko, pahe, anya)",
-                         "version":  "1.0.0",
-                         "author":  "Nuvio Team",
-                         "supportedTypes":  [
-                                                "movie",
-                                                "tv"
-                                            ],
-                         "filename":  "providers/vidnest-anime.js",
-                         "enabled":  true,
-                         "formats":  [
-                                         "m3u8"
-                                     ],
-                         "logo":  "https://vidnest.fun/favicon.ico",
-                         "contentLanguage":  [
-                                                 "te",
-                                                 "en",
-                                                 "hi",
-                                                 "ja",
-                                                 "ta"
-                                             ],
-                         "limited":  true,
-                         "notes":  "Automatically maps TMDB IDs to AniList. Supports sub/dub."
-                     },
-                     {
-                         "id":  "ls2allanimes",
-                         "name":  "LS2AllAnimes",
-                         "description":  "Multi-language Anime \u0026 Animated Movies in Hindi, Tamil, Telugu, Malayalam, English \u0026 Japanese",
-                         "version":  "1.0.0",
-                         "author":  "Chole Bhature",
-                         "supportedTypes":  [
-                                                "anime",
-                                                "movie",
-                                                "tv"
-                                            ],
-                         "filename":  "providers/ls2allanimes.js",
-                         "enabled":  true,
-                         "formats":  [
-                                         "mkv",
-                                         "mp4"
-                                     ],
-                         "logo":  "https://www.google.com/s2/favicons?domain=ls2allanimes.fun\u0026sz=128",
-                         "contentLanguage":  [
-                                                 "te",
-                                                 "hi",
-                                                 "ta",
-                                                 "ml",
-                                                 "en",
-                                                 "ja"
-                                             ]
-                     },
-                     {
-                         "id":  "einthusan",
-                         "name":  "Einthusan",
-                         "description":  "Premium South Asian movies in HD (Hindi, Tamil, Telugu, Malayalam, etc.)",
-                         "version":  "1.0.0",
-                         "author":  "Chole Bhature",
-                         "supportedTypes":  [
-                                                "movie"
-                                            ],
-                         "filename":  "providers/einthusan.js",
-                         "enabled":  true,
-                         "formats":  [
-                                         "mp4"
-                                     ],
-                         "logo":  "https://www.google.com/s2/favicons?domain=einthusan.tv\u0026sz=128",
-                         "contentLanguage":  [
-                                                 "te",
-                                                 "hi",
-                                                 "ta",
-                                                 "ml",
-                                                 "kn",
-                                                 "bn",
-                                                 "mr",
-                                                 "pa",
-                                                 "en"
-                                             ]
-                     },
-                     {
-                         "id":  "moviesdrive",
-                         "name":  "MoviesDrive",
-                         "description":  "MoviesDrive streaming with HubCloud and Google Drive extraction",
-                         "version":  "1.0.0",
-                         "author":  "Chole Bhature",
-                         "supportedTypes":  [
-                                                "movie",
-                                                "tv"
-                                            ],
-                         "filename":  "providers/moviesdrive.js",
-                         "enabled":  true,
-                         "formats":  [
-                                         "mp4",
-                                         "m3u8"
-                                     ],
-                         "logo":  "https://www.google.com/s2/favicons?domain=moviesdrives.my\u0026sz=128",
-                         "contentLanguage":  [
-                                                 "te",
-                                                 "en",
-                                                 "hi",
-                                                 "ta"
-                                             ]
-                     },
-                     {
-                         "id":  "4khdhub",
-                         "name":  "4KHDHub",
-                         "description":  "4KHDHub direct links",
-                         "version":  "1.0.2",
-                         "author":  "Chole Bhature",
-                         "supportedTypes":  [
-                                                "movie",
-                                                "tv"
-                                            ],
-                         "filename":  "providers/4khdhub.js",
-                         "enabled":  true,
-                         "formats":  [
-                                         "mp4",
-                                         "m3u8"
-                                     ],
-                         "logo":  "https://www.google.com/s2/favicons?domain=4khdhub.click\u0026sz=128",
-                         "contentLanguage":  [
-                                                 "te",
-                                                 "en",
-                                                 "hi",
-                                                 "ta"
-                                             ]
-                     },
-                     {
-                         "id":  "hdhub4u",
-                         "name":  "HDHub4u",
-                         "description":  "Direct links from HDHub4u with high-speed download support",
-                         "version":  "1.1.0",
-                         "author":  "Chole Bhature",
-                         "supportedTypes":  [
-                                                "movie",
-                                                "tv"
-                                            ],
-                         "filename":  "providers/hdhub4u.js",
-                         "enabled":  true,
-                         "formats":  [
-                                         "mp4",
-                                         "m3u8"
-                                     ],
-                         "logo":  "https://www.google.com/s2/favicons?domain=new6.hdhub4u.fo\u0026sz=128",
-                         "contentLanguage":  [
-                                                 "te",
-                                                 "en",
-                                                 "hi",
-                                                 "ta"
-                                             ]
-                     },
-                     {
-                         "id":  "multimovies",
-                         "name":  "MultiMovies",
-                         "description":  "MultiMovies fast streaming servers with direct embeds and dual audio support",
-                         "version":  "1.0.0",
-                         "author":  "Chole Bhature",
-                         "supportedTypes":  [
-                                                "movie",
-                                                "tv"
-                                            ],
-                         "filename":  "providers/multimovies.js",
-                         "enabled":  true,
-                         "formats":  [
-                                         "m3u8",
-                                         "mp4"
-                                     ],
-                         "logo":  "https://www.google.com/s2/favicons?domain=multimovies.garden\u0026sz=128",
-                         "contentLanguage":  [
-                                                 "te",
-                                                 "en",
-                                                 "hi",
-                                                 "ta"
-                                             ]
-                     },
-                     {
-                         "id":  "toonstream",
-                         "name":  "ToonStream",
-                         "description":  "ToonStream direct anime and cartoon streaming with Hindi and English dubs",
-                         "version":  "1.0.0",
-                         "author":  "Chole Bhature",
-                         "supportedTypes":  [
-                                                "movie",
-                                                "tv"
-                                            ],
-                         "filename":  "providers/toonstream.js",
-                         "enabled":  true,
-                         "formats":  [
-                                         "m3u8",
-                                         "mp4"
-                                     ],
-                         "logo":  "https://www.google.com/s2/favicons?domain=toonstream.us\u0026sz=128",
-                         "contentLanguage":  [
-                                                 "te",
-                                                 "en",
-                                                 "hi",
-                                                 "ja",
-                                                 "ta"
-                                             ]
-                     },
-                     {
-                         "id":  "vegamovies",
-                         "name":  "VegaMovies",
-                         "description":  "VegaMovies stream provider",
-                         "version":  "1.0.0",
-                         "author":  "Chole Bhature",
-                         "supportedTypes":  [
-                                                "movie",
-                                                "tv"
-                                            ],
-                         "filename":  "providers/vegamovies.js",
-                         "enabled":  true,
-                         "formats":  [
-                                         "mp4",
-                                         "m3u8"
-                                     ],
-                         "logo":  "",
-                         "contentLanguage":  [
-                                                 "te",
-                                                 "en",
-                                                 "hi",
-                                                 "ta"
-                                             ]
-                     },
-                     {
-                         "id":  "desiflix",
-                         "name":  "DesiFlix",
-                         "description":  "DesiFlix stream provider",
-                         "version":  "1.0.0",
-                         "author":  "Chole Bhature",
-                         "supportedTypes":  [
-                                                "movie",
-                                                "tv"
-                                            ],
-                         "filename":  "providers/desiflix.js",
-                         "enabled":  true,
-                         "formats":  [
-                                         "mp4",
-                                         "m3u8"
-                                     ],
-                         "logo":  "",
-                         "contentLanguage":  [
-                                                 "te",
-                                                 "en",
-                                                 "hi",
-                                                 "ta"
-                                             ]
-                     },
-                     {
-                         "id":  "animesalt",
-                         "name":  "AnimeSalt",
-                         "description":  "AnimeSalt stream provider",
-                         "version":  "1.0.0",
-                         "author":  "Chole Bhature",
-                         "supportedTypes":  [
-                                                "anime",
-                                                "movie",
-                                                "tv"
-                                            ],
-                         "filename":  "providers/animesalt.js",
-                         "enabled":  true,
-                         "formats":  [
-                                         "mp4",
-                                         "m3u8"
-                                     ],
-                         "logo":  "",
-                         "contentLanguage":  [
-                                                 "te",
-                                                 "ja",
-                                                 "en",
-                                                 "hi",
-                                                 "ta"
-                                             ]
-                     },
-                     {
-                         "id":  "kurage",
-                         "name":  "Kurage",
-                         "description":  "Kurage.live anime streaming with tRPC API and multi-server proxy support",
-                         "version":  "1.0.0",
-                         "author":  "Chole Bhature",
-                         "supportedTypes":  [
-                                                "anime",
-                                                "movie",
-                                                "tv"
-                                            ],
-                         "filename":  "providers/kurage.js",
-                         "enabled":  true,
-                         "formats":  [
-                                         "mp4",
-                                         "m3u8"
-                                     ],
-                         "logo":  "https://kurage.live/favicon.ico",
-                         "contentLanguage":  [
-                                                 "te",
-                                                 "ja",
-                                                 "en",
-                                                 "hi",
-                                                 "ta"
-                                             ]
-                     },
-                     {
-                         "id":  "torrentio",
-                         "name":  "Torrentio",
-                         "description":  "Torrentio stream provider",
-                         "version":  "1.0.0",
-                         "author":  "Chole Bhature",
-                         "supportedTypes":  [
-                                                "movie",
-                                                "tv"
-                                            ],
-                         "filename":  "providers/torrentio.js",
-                         "enabled":  true,
-                         "formats":  [
-                                         "mp4",
-                                         "m3u8"
-                                     ],
-                         "logo":  "",
-                         "contentLanguage":  [
-                                                 "te",
-                                                 "en",
-                                                 "hi",
-                                                 "ta"
-                                             ]
-                     }
-                 ]
+    "manifestVersion": 1,
+    "name": "Telugu #1 & Multi-Audio Dubbed Nuvio Repo",
+    "version": "1.1.0",
+    "description": "Curated Nuvio provider repository with Telugu (te) as #1 audio preference across all multi-language dubbed movies, series, and anime.",
+    "defaultLanguage": "te",
+    "preferredLanguages": [
+        "te",
+        "hi",
+        "ta",
+        "ml",
+        "kn",
+        "en",
+        "ja"
+    ],
+    "scrapers": [
+        {
+            "id": "mallumv",
+            "name": "MalluMV",
+            "description": "MalluMV direct links with support for Tamil, Telugu, Hindi, Malayalam, and Kannada movies",
+            "version": "1.0.1",
+            "author": "Nuvio Team",
+            "supportedTypes": [
+                "movie"
+            ],
+            "filename": "providers/mallumv.js",
+            "enabled": true,
+            "formats": [
+                "mkv",
+                "mp4"
+            ],
+            "logo": "https://mallumv.life/favicon.ico",
+            "contentLanguage": [
+                "te",
+                "ta",
+                "hi",
+                "ml",
+                "kn",
+                "en",
+                "ja"
+            ]
+        },
+        {
+            "id": "moviebox",
+            "name": "MovieBox",
+            "description": "MovieBox streaming with multiple language support (DASH + MP4)",
+            "version": "1.1.0",
+            "author": "Nuvio Team",
+            "supportedTypes": [
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/moviebox.js",
+            "enabled": true,
+            "formats": [
+                "mp4",
+                "mpd"
+            ],
+            "logo": "https://moviebox.ph/favicon.ico",
+            "contentLanguage": [
+                "te",
+                "en",
+                "hi",
+                "ta",
+                "ml",
+                "kn",
+                "ja"
+            ]
+        },
+        {
+            "id": "movieblast",
+            "name": "MovieBlast",
+            "description": "Direct links via MovieBlast API with multi-language support",
+            "version": "1.0.0",
+            "author": "Nuvio Team",
+            "supportedTypes": [
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/movieblast.js",
+            "enabled": true,
+            "formats": [
+                "mp4",
+                "mkv"
+            ],
+            "logo": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/movieblast.png",
+            "contentLanguage": [
+                "te",
+                "hi",
+                "en",
+                "ta",
+                "ml",
+                "kn",
+                "ja"
+            ]
+        },
+        {
+            "id": "netmirror",
+            "name": "NetMirror",
+            "description": "Streaming links from netmirror. Automatically disabled on iOS due to compatibility issues.",
+            "version": "1.0.3",
+            "author": "Nuvio Team",
+            "supportedTypes": [
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/netmirror.js",
+            "enabled": true,
+            "hasSettings": true,
+            "logo": "https://net22.cc/favicon.ico",
+            "contentLanguage": [
+                "te",
+                "en",
+                "hi",
+                "ta",
+                "ml",
+                "kn",
+                "ja"
+            ],
+            "disabledPlatforms": [
+                "ios"
+            ],
+            "supportsExternalPlayer": false
+        },
+        {
+            "id": "cinemacity",
+            "name": "CinemaCity",
+            "description": "CinemaCity (Multi-Language)",
+            "version": "1.0.0",
+            "author": "Nuvio Team",
+            "supportedTypes": [
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/cinemacity.js",
+            "enabled": true,
+            "formats": [
+                "mp4"
+            ],
+            "logo": "https://www.google.com/s2/favicons?domain=cinema-city.pl&sz=128",
+            "contentLanguage": [
+                "te",
+                "en",
+                "hi",
+                "ta",
+                "id",
+                "pl",
+                "ar",
+                "ml",
+                "kn",
+                "ja"
+            ]
+        },
+        {
+            "id": "castle",
+            "name": "Castle",
+            "description": "Multi Lang provider",
+            "version": "1.0.0",
+            "author": "Nuvio Team",
+            "supportedTypes": [
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/castle.js",
+            "enabled": true,
+            "formats": [
+                "mp4",
+                "m3u8"
+            ],
+            "logo": "https://static.hbayy.com/simple-blog-13/prod/_nuxt/big-logo.DESZ4mBj.png",
+            "contentLanguage": [
+                "te",
+                "en",
+                "hi",
+                "ta",
+                "ml",
+                "kn",
+                "ja"
+            ]
+        },
+        {
+            "id": "allmovieland",
+            "name": "AllMovieLand",
+            "description": "AllMovieLand streaming provider with multi-language support",
+            "version": "1.0.0",
+            "author": "Nuvio Team",
+            "supportedTypes": [
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/allmovieland.js",
+            "enabled": true,
+            "formats": [
+                "m3u8"
+            ],
+            "logo": "https://www.google.com/s2/favicons?domain=allmovieland.one&sz=128",
+            "contentLanguage": [
+                "te",
+                "en",
+                "hi",
+                "ta",
+                "ml",
+                "kn",
+                "ja"
+            ]
+        },
+        {
+            "id": "streamflix",
+            "name": "StreamFlix",
+            "description": "Direct links via StreamFlix API",
+            "version": "1.0.0",
+            "author": "Nuvio Team",
+            "supportedTypes": [
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/streamflix.js",
+            "enabled": true,
+            "formats": [
+                "mkv"
+            ],
+            "logo": "https://streamflix.app/assets/images/logo-text-148x72.png",
+            "contentLanguage": [
+                "te",
+                "en",
+                "hi",
+                "ta",
+                "ml",
+                "kn",
+                "ja"
+            ]
+        },
+        {
+            "id": "uhdmovies",
+            "name": "UHDMovies",
+            "description": "UHD Movies streaming with multiple resolution",
+            "version": "1.2.0",
+            "author": "Nuvio Team",
+            "supportedTypes": [
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/uhdmovies.js",
+            "enabled": true,
+            "formats": [
+                "mkv"
+            ],
+            "logo": "https://www.google.com/s2/favicons?domain=uhdmovies.pink&sz=128",
+            "contentLanguage": [
+                "te",
+                "en",
+                "hi",
+                "ta",
+                "ml",
+                "kn",
+                "ja"
+            ]
+        },
+        {
+            "id": "moviesmod",
+            "name": "MoviesMod",
+            "description": "Movie and TV show streams from MoviesMod with multiple quality options",
+            "version": "1.0.1",
+            "author": "Nuvio Team",
+            "supportedTypes": [
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/moviesmod.js",
+            "enabled": true,
+            "formats": [
+                "mkv"
+            ],
+            "logo": "https://www.google.com/s2/favicons?domain=moviesmod.farm&sz=128",
+            "contentLanguage": [
+                "te",
+                "en",
+                "hi",
+                "ta",
+                "ml",
+                "kn",
+                "ja"
+            ]
+        },
+        {
+            "id": "dooflix",
+            "name": "DooFlix",
+            "description": "Fast streaming provider with direct TMDB integration",
+            "version": "1.0.0",
+            "author": "Nuvio Team",
+            "supportedTypes": [
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/dooflix.js",
+            "enabled": true,
+            "formats": [
+                "m3u8"
+            ],
+            "logo": "https://www.google.com/s2/favicons?domain=dooflix.org&sz=128",
+            "contentLanguage": [
+                "te",
+                "en",
+                "hi",
+                "ta",
+                "ml",
+                "kn",
+                "ja"
+            ]
+        },
+        {
+            "id": "showbox",
+            "name": "ShowBox",
+            "description": "ShowBox streaming with multiple quality options and versions",
+            "version": "1.0.0",
+            "author": "Nuvio Team",
+            "supportedTypes": [
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/showbox.js",
+            "enabled": true,
+            "hasSettings": true,
+            "formats": [
+                "mp4",
+                "mkv"
+            ],
+            "logo": "https://raw.githubusercontent.com/tapframe/nuvio-providers/main/Assets/Logo-2.png",
+            "contentLanguage": [
+                "te",
+                "en",
+                "hi",
+                "ta",
+                "ml",
+                "kn",
+                "ja"
+            ]
+        },
+        {
+            "id": "anizone",
+            "name": "AniZone",
+            "description": "AniZone high-quality anime streaming with multi-audio and soft subtitles",
+            "version": "1.0.0",
+            "author": "Nuvio Team",
+            "supportedTypes": [
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/anizone.js",
+            "enabled": true,
+            "formats": [
+                "m3u8"
+            ],
+            "logo": "https://anizone.to/favicon.ico",
+            "contentLanguage": [
+                "te",
+                "en",
+                "hi",
+                "ta",
+                "ml",
+                "kn",
+                "ja"
+            ]
+        },
+        {
+            "id": "animepahe",
+            "name": "AnimePahe",
+            "description": "AnimePahe (Sub/Dub)",
+            "version": "1.0.1",
+            "author": "Nuvio Team",
+            "supportedTypes": [
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/animepahe.js",
+            "enabled": true,
+            "hasSettings": true,
+            "formats": [
+                "m3u8"
+            ],
+            "logo": "https://www.google.com/s2/favicons?domain=animepahe.ru&sz=128",
+            "contentLanguage": [
+                "te",
+                "en",
+                "hi",
+                "ta",
+                "ml",
+                "kn",
+                "ja"
+            ]
+        },
+        {
+            "id": "hianime",
+            "name": "HiAnime",
+            "description": "HiAnime multi-server anime streaming with real-time mapping and subtitles",
+            "version": "1.0.0",
+            "author": "Nuvio Team",
+            "supportedTypes": [
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/hianime.js",
+            "enabled": true,
+            "hasSettings": true,
+            "formats": [
+                "m3u8"
+            ],
+            "logo": "https://www.google.com/s2/favicons?domain=hianime.to&sz=128",
+            "contentLanguage": [
+                "te",
+                "en",
+                "hi",
+                "ta",
+                "ml",
+                "kn",
+                "ja"
+            ]
+        },
+        {
+            "id": "vidnest-anime",
+            "name": "VidnestAnime",
+            "description": "Vidnest anime streaming with TMDB→AniList mapping and 5 servers (hindi, satoru, miko, pahe, anya)",
+            "version": "1.0.0",
+            "author": "Nuvio Team",
+            "supportedTypes": [
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/vidnest-anime.js",
+            "enabled": true,
+            "formats": [
+                "m3u8"
+            ],
+            "logo": "https://vidnest.fun/favicon.ico",
+            "contentLanguage": [
+                "te",
+                "en",
+                "hi",
+                "ja",
+                "ta",
+                "ml",
+                "kn"
+            ],
+            "limited": true,
+            "notes": "Automatically maps TMDB IDs to AniList. Supports sub/dub."
+        },
+        {
+            "id": "ls2allanimes",
+            "name": "LS2AllAnimes",
+            "description": "Multi-language Anime & Animated Movies in Hindi, Tamil, Telugu, Malayalam, English & Japanese",
+            "version": "1.0.0",
+            "author": "Chole Bhature",
+            "supportedTypes": [
+                "anime",
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/ls2allanimes.js",
+            "enabled": true,
+            "formats": [
+                "mkv",
+                "mp4"
+            ],
+            "logo": "https://www.google.com/s2/favicons?domain=ls2allanimes.fun&sz=128",
+            "contentLanguage": [
+                "te",
+                "hi",
+                "ta",
+                "ml",
+                "en",
+                "ja",
+                "kn"
+            ]
+        },
+        {
+            "id": "einthusan",
+            "name": "Einthusan",
+            "description": "Premium South Asian movies in HD (Hindi, Tamil, Telugu, Malayalam, etc.)",
+            "version": "1.0.0",
+            "author": "Chole Bhature",
+            "supportedTypes": [
+                "movie"
+            ],
+            "filename": "providers/einthusan.js",
+            "enabled": true,
+            "formats": [
+                "mp4"
+            ],
+            "logo": "https://www.google.com/s2/favicons?domain=einthusan.tv&sz=128",
+            "contentLanguage": [
+                "te",
+                "hi",
+                "ta",
+                "ml",
+                "kn",
+                "bn",
+                "mr",
+                "pa",
+                "en",
+                "ja"
+            ]
+        },
+        {
+            "id": "moviesdrive",
+            "name": "MoviesDrive",
+            "description": "MoviesDrive streaming with HubCloud and Google Drive extraction",
+            "version": "1.0.0",
+            "author": "Chole Bhature",
+            "supportedTypes": [
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/moviesdrive.js",
+            "enabled": true,
+            "formats": [
+                "mp4",
+                "m3u8"
+            ],
+            "logo": "https://www.google.com/s2/favicons?domain=moviesdrives.my&sz=128",
+            "contentLanguage": [
+                "te",
+                "en",
+                "hi",
+                "ta",
+                "ml",
+                "kn",
+                "ja"
+            ]
+        },
+        {
+            "id": "4khdhub",
+            "name": "4KHDHub",
+            "description": "4KHDHub direct links",
+            "version": "1.0.2",
+            "author": "Chole Bhature",
+            "supportedTypes": [
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/4khdhub.js",
+            "enabled": true,
+            "formats": [
+                "mp4",
+                "m3u8"
+            ],
+            "logo": "https://www.google.com/s2/favicons?domain=4khdhub.click&sz=128",
+            "contentLanguage": [
+                "te",
+                "en",
+                "hi",
+                "ta",
+                "ml",
+                "kn",
+                "ja"
+            ]
+        },
+        {
+            "id": "hdhub4u",
+            "name": "HDHub4u",
+            "description": "Direct links from HDHub4u with high-speed download support",
+            "version": "1.1.0",
+            "author": "Chole Bhature",
+            "supportedTypes": [
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/hdhub4u.js",
+            "enabled": true,
+            "formats": [
+                "mp4",
+                "m3u8"
+            ],
+            "logo": "https://www.google.com/s2/favicons?domain=new6.hdhub4u.fo&sz=128",
+            "contentLanguage": [
+                "te",
+                "en",
+                "hi",
+                "ta",
+                "ml",
+                "kn",
+                "ja"
+            ]
+        },
+        {
+            "id": "multimovies",
+            "name": "MultiMovies",
+            "description": "MultiMovies fast streaming servers with direct embeds and dual audio support",
+            "version": "1.0.0",
+            "author": "Chole Bhature",
+            "supportedTypes": [
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/multimovies.js",
+            "enabled": true,
+            "formats": [
+                "m3u8",
+                "mp4"
+            ],
+            "logo": "https://www.google.com/s2/favicons?domain=multimovies.garden&sz=128",
+            "contentLanguage": [
+                "te",
+                "en",
+                "hi",
+                "ta",
+                "ml",
+                "kn",
+                "ja"
+            ]
+        },
+        {
+            "id": "toonstream",
+            "name": "ToonStream",
+            "description": "ToonStream direct anime and cartoon streaming with Hindi and English dubs",
+            "version": "1.0.0",
+            "author": "Chole Bhature",
+            "supportedTypes": [
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/toonstream.js",
+            "enabled": true,
+            "formats": [
+                "m3u8",
+                "mp4"
+            ],
+            "logo": "https://www.google.com/s2/favicons?domain=toonstream.us&sz=128",
+            "contentLanguage": [
+                "te",
+                "en",
+                "hi",
+                "ja",
+                "ta",
+                "ml",
+                "kn"
+            ]
+        },
+        {
+            "id": "vegamovies",
+            "name": "VegaMovies",
+            "description": "VegaMovies stream provider",
+            "version": "1.0.0",
+            "author": "Chole Bhature",
+            "supportedTypes": [
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/vegamovies.js",
+            "enabled": true,
+            "formats": [
+                "mp4",
+                "m3u8"
+            ],
+            "logo": "",
+            "contentLanguage": [
+                "te",
+                "en",
+                "hi",
+                "ta",
+                "ml",
+                "kn",
+                "ja"
+            ]
+        },
+        {
+            "id": "desiflix",
+            "name": "DesiFlix",
+            "description": "DesiFlix stream provider",
+            "version": "1.0.0",
+            "author": "Chole Bhature",
+            "supportedTypes": [
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/desiflix.js",
+            "enabled": true,
+            "formats": [
+                "mp4",
+                "m3u8"
+            ],
+            "logo": "",
+            "contentLanguage": [
+                "te",
+                "en",
+                "hi",
+                "ta",
+                "ml",
+                "kn",
+                "ja"
+            ]
+        },
+        {
+            "id": "animesalt",
+            "name": "AnimeSalt",
+            "description": "AnimeSalt stream provider",
+            "version": "1.0.0",
+            "author": "Chole Bhature",
+            "supportedTypes": [
+                "anime",
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/animesalt.js",
+            "enabled": true,
+            "formats": [
+                "mp4",
+                "m3u8"
+            ],
+            "logo": "",
+            "contentLanguage": [
+                "te",
+                "ja",
+                "en",
+                "hi",
+                "ta",
+                "ml",
+                "kn"
+            ]
+        },
+        {
+            "id": "kurage",
+            "name": "Kurage",
+            "description": "Kurage.live anime streaming with tRPC API and multi-server proxy support",
+            "version": "1.0.0",
+            "author": "Chole Bhature",
+            "supportedTypes": [
+                "anime",
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/kurage.js",
+            "enabled": true,
+            "formats": [
+                "mp4",
+                "m3u8"
+            ],
+            "logo": "https://kurage.live/favicon.ico",
+            "contentLanguage": [
+                "te",
+                "ja",
+                "en",
+                "hi",
+                "ta",
+                "ml",
+                "kn"
+            ]
+        },
+        {
+            "id": "torrentio",
+            "name": "Torrentio",
+            "description": "Torrentio stream provider",
+            "version": "1.0.0",
+            "author": "Chole Bhature",
+            "supportedTypes": [
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/torrentio.js",
+            "enabled": true,
+            "formats": [
+                "mp4",
+                "m3u8"
+            ],
+            "logo": "",
+            "contentLanguage": [
+                "te",
+                "en",
+                "hi",
+                "ta",
+                "ml",
+                "kn",
+                "ja"
+            ]
+        }
+    ]
 }
