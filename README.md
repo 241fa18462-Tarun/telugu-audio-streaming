@@ -1,40 +1,133 @@
-# Telugu Audio Only Streaming Repository
+<div align="center">
 
-This repository is configured strictly for **Telugu (`te`) audio only** across **CloudStream**, **Nuvio**, and **Stremio** addon catalogues.
+<!-- Animated Wave Header -->
+<img src="https://vercel.app" width="100%" />
 
-> **Note:** Providers like `Kisskh`, `Dahmermovies`, and `Vidlink` are **not** in this repository. If they appear in Nuvio, remove or disable the other plugin repositories in **Nuvio → Settings → Media → Plugins**.
+<!-- Animated Typing SVG -->
+<p align="center">
+  <img src="https://demolab.com" alt="Typing SVG" />
+</p>
 
-## Folder Structure
+<!-- Status Badges -->
+<p align="center">
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+</p>
 
-- `cloudstream/repo.json` — CloudStream repository entry point (`Telugu Audio Only Repo`)
-- `cloudstream/plugins.json` — **32** Telugu-configured CloudStream plugins (`"language": "te"`)
-- `nuvio/manifest.json` — **22** Nuvio scrapers configured strictly for `"te"` (`defaultLanguage: "te"`, `preferredLanguages: ["te"]`, `contentLanguage: ["te"]`)
-- `nuvio/providers/*.js` — Self-contained Nuvio scraper scripts
-- `stremio/manifest.json` — Installable Stremio / Nuvio catalog addon manifest (`Telugu Audio Only Hub`)
-- `stremio-addons.json` — Stremio & Nuvio catalog/stream addon URLs configured for Telugu (`te`) only
+</div>
 
 ---
 
-## Setup
+## 🚀 Overview
 
-### 1. CloudStream (Telugu Audio Only)
-1. Open **CloudStream → Settings → Extensions → Add repository** and paste:
-   `https://raw.githubusercontent.com/241fa18462-Tarun/telugu-audio-streaming/main/cloudstream/repo.json`
-2. Open **Settings → Player → Preferred audio language** and set it to **Telugu (`te`)**.
+A pre-configured, **Telugu-only (`te`)** streaming setup for **Nuvio** and **Stremio**. It combines a unified 21-scraper Nuvio plugin repository with curated Indian OTT catalogs and language-filtered stream addons to prioritize Telugu audio tracks and dubbed releases.
 
-### 2. Nuvio Plugins (Telugu Audio Only)
-1. Open **Nuvio → Settings → Media → Plugins → Add Repository** and paste:
-   `https://raw.githubusercontent.com/241fa18462-Tarun/telugu-audio-streaming/main/nuvio/manifest.json`
-2. Remove/disable any other non-Telugu plugin repositories if you do not want `Kisskh`, `Dahmermovies`, `Vidlink`, etc. to appear.
-3. In **Nuvio Player Settings**, set **Default Audio Language** to **Telugu (`te`)**.
+---
 
-### 3. Nuvio & Stremio Addons (Telugu Audio Only)
-1. Open **Nuvio → Settings → Media → Addons → Install Addon** (or Stremio → Addons) and paste:
-   - **Telugu Audio Only Hub (This Repo):** `https://raw.githubusercontent.com/241fa18462-Tarun/telugu-audio-streaming/main/stremio/manifest.json`
-   - **IndiaStreams:** `https://indiastreams.rdata.in/manifest.json`
-   - **AIOStreams (ElfHosted):** `https://aiostreams.elfhosted.com/manifest.json` (configure at `https://aiostreams.elfhosted.com/configure`)
-   - **Torrentio:** `https://torrentio.strem.fun/language=telugu|qualityfilter=1080p,720p,480p|sizefilter=15/manifest.json` (configure at `https://torrentio.strem.fun/configure`)
-   - **MediaFusion (ElfHosted):** `https://mediafusion.elfhosted.com/manifest.json`
-   - **Comet (ElfHosted):** `https://comet.elfhosted.com/manifest.json`
-   - **WebStreamr:** `https://webstreamr.hayd.uk/manifest.json`
-2. In **AIOStreams / Torrentio / Comet**, set **Language** to **Telugu (`te`) only**.
+## 🧩 1. Nuvio Plugin Repository
+
+Navigate to **Nuvio → Settings → Media → Plugins** and paste this single repository URL:
+
+```text
+https://githubusercontent.com
+```
+
+### Included Telugu-Filtered Scrapers (21 Total)
+
+| Category | Providers | Supported Types |
+| :--- | :--- | :--- |
+| **Regional & Indian OTT** | `CNCVerse`, `Nuvibox`, `Einthusan`, `MalluMV`, `MoviesDrive` | Movies, TV |
+| **Direct & Multi-Host** | `4KHDHub`, `MoviesMod`, `WebStreamr`, `Castle`, `MovieBox`, `MovieBlast`, `NetMirror`, `StreamFlix`, `AllMovieLand`, `DooFlix`, `CinemaCity` | Movies, TV |
+| **Debrid & Torrent** | `Torrentio`, `Comet`, `Peerflix` | Movies, TV |
+| **Telugu & Multi-Audio Anime** | `LS2AllAnimes`, `AnimeSalt` | Anime, Movies, TV |
+
+---
+
+## 📦 2. Addons Setup (Install in Order)
+
+Navigate to **Nuvio → Settings → Media → Addons** (or Stremio Addons) and install the manifests in the exact order below for clean catalog sorting and stream priority:
+
+### 1️⃣ IndiaStreams (Indian OTT Catalogs)
+Trending movies and series across Netflix, Prime Video, JioHotstar, SonyLIV, and ZEE5 in India.
+```text
+https://rdata.in
+```
+
+### 2️⃣ TFI Movies (Telugu & Dubbed Catalogs)
+Daily-updated Telugu releases, decade blockbusters, YouTube classics, and South/English/Hindi titles dubbed in Telugu.
+```text
+https://vercel.app
+```
+
+### 3️⃣ CNCVerse Bridge (Streams + Regional Catalogs)
+Cloudstream bridge featuring regional catalogs (including Moviezwap Telugu/Tamil) and direct streams.
+```text
+https://dpdns.org
+```
+
+### 4️⃣ Torrentio (Telugu Filtered)
+Pre-configured for Telugu streams (`1080p`, `720p`, `480p`) with a 15 GB size cap.
+```text
+https://strem.fun|qualityfilter=1080p,720p,480p|sizefilter=15/manifest.json
+```
+
+### 5️⃣ Nuvibox (Telugu Only)
+Direct HTTP movies and series streams filtered specifically for Telugu audio.
+```text
+https://workers.dev|langs=telugu|sort=quality_desc/manifest.json
+```
+
+### 6️⃣ Comet (Telugu Only)
+Fast torrent/debrid search restricted to Telugu (`te`) audio tracks.
+```text
+https://elfhosted.com
+```
+
+### 7️⃣ WebStreamrMBG (Multi-Language HTTP)
+Direct HTTP scraper supporting multi-audio sources (`4KHDHub`, `HDHub4u`, `MovieBox`, `VidSrc`, etc.).
+```text
+https://baby-beamup.club
+```
+
+### 8️⃣ Peerflix
+Cached torrent and multi-language stream fallback for movies and series.
+```text
+https://peerflix.mov
+```
+
+### 9️⃣ AIOMetadata (`te-IN`)
+Metadata provider configured for Telugu (`te-IN`) across TMDB, TVDB, IMDb, and MyAnimeList.
+```text
+https://elfhosted.com
+```
+
+---
+
+## ⚙️ 3. Recommended App Settings
+
+1. **Default Audio Language:** Set to **Telugu (`te`)** in player/playback settings.
+2. **Clean Home Screen Catalogs:**
+   - Open **Nuvio Catalog Addon** and **AIOMetadata** settings.
+   - Disable extra Home Page rows (`Spotlight`, `Discovery`, `Networks`, `Genres`, `Moods & Vibes`, `Based On`, `Film Collection`, `Actors`, `Legendary Directors`, `By Decade`, `Anime`, `Awards`, `International Cinema`, `Documentaries`, `Reality TV`, `Independent & Festival Picks`, `TMDB Trending - Series`, `TMDB Airing Today - Series`, `TVmaze Daily Schedule - Series`).
+   - Keep **IndiaStreams** and **TFI Movies** active so your home screen highlights Telugu and Indian OTT releases.
+
+---
+
+<div align="center">
+
+### ⭐ Support & Updates
+
+If this configuration helps your streaming setup, consider giving the repository a **Star** and following for future scraper updates!
+
+<a href="https://github.com">
+  <img src="https://shields.io" alt="GitHub Stars" />
+</a>
+<a href="https://github.com">
+  <img src="https://shields.io" alt="Follow Tarun" />
+</a>
+
+<img src="https://vercel.app" width="100%" />
+
+</div>
