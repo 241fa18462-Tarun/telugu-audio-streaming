@@ -21,9 +21,55 @@
       "quality"
     ]
   },
+  "homeCatalogPreferences": {
+    "order": [
+      "Streaming Services",
+      "TFI Movies (Telugu & Telugu Dubbed)"
+    ],
+    "hideHomeCatalogs": [
+      "Spotlight",
+      "Discovery",
+      "Networks",
+      "Genres",
+      "Moods & Vibes",
+      "Based On",
+      "Film Collection",
+      "Actors",
+      "Legendary Directors",
+      "By Decade",
+      "Anime",
+      "Awards",
+      "International Cinema",
+      "Documentaries",
+      "Reality TV",
+      "Independent & Festival Picks (Movies)",
+      "Documentaries (Movies)",
+      "Documentaries Series (Series)",
+      "TMDB Trending (Series)",
+      "TMDB Airing Today (Series)",
+      "TVmaze Daily Schedule (Series)"
+    ]
+  },
   "catalogAddons": [
     {
+      "name": "Streaming Services Catalog (Nuvio / IndiaStreams)",
+      "order": 1,
+      "type": "catalog",
+      "manifestUrl": "https://indiastreams.rdata.in/manifest.json",
+      "languages": ["te"],
+      "notes": "Keep Streaming Services catalog first on Home Page"
+    },
+    {
+      "name": "TFI Movies (Telugu & Telugu Dubbed)",
+      "order": 2,
+      "type": "catalog",
+      "manifestUrl": "https://tfi-movies.vercel.app/te,south,en,hi,te-tv,south-tv,en-tv,hi-tv,bb-2020s,bb-2010s,bb-2000s,bb-90s,bb-old,yt/manifest.json",
+      "languages": ["te"],
+      "notes": "19 Telugu & Telugu-dubbed movie, series, blockbuster decade, and YouTube catalogs"
+    },
+    {
       "name": "Telugu Audio Only Hub (Repo Addon)",
+      "order": 3,
       "type": "catalog",
       "manifestUrl": "https://raw.githubusercontent.com/241fa18462-Tarun/telugu-audio-streaming/main/stremio/manifest.json",
       "languages": ["te"],
@@ -31,17 +77,11 @@
     },
     {
       "name": "AIOMetadata (Custom)",
+      "order": 4,
       "type": "catalog-meta",
       "manifestUrl": "https://aiometadata.elfhosted.com/stremio/90891ec1-2abf-416e-95d5-e473a6196cfe/manifest.json",
       "languages": ["te"],
-      "notes": "Custom AIOMetadata ElfHosted manifest"
-    },
-    {
-      "name": "IndiaStreams",
-      "type": "catalog",
-      "manifestUrl": "https://indiastreams.rdata.in/manifest.json",
-      "languages": ["te"],
-      "notes": "Enable Telugu catalog only"
+      "notes": "Disable TMDB Trending (Series), TMDB Airing Today (Series), and TVmaze Daily Schedule (Series) in catalog settings"
     }
   ],
   "streamAddons": [
