@@ -104,7 +104,7 @@ function getStreams(tmdbId, mediaType, season, episode) {
     if (!imdbId)
       imdbId = tmdbId;
     var debridSegment = getDebridPathSegment();
-    var configParts = ["language=telugu"];
+    var configParts = ["language=telugu", "qualityfilter=1080p,720p,480p", "sizefilter=15"];
     if (debridSegment) {
       configParts.push(debridSegment);
     }

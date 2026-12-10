@@ -56,9 +56,9 @@
     {
       "name": "Torrentio (Telugu Only)",
       "type": "streams",
-      "manifestUrl": "https://torrentio.strem.fun/language=telugu/manifest.json",
+      "manifestUrl": "https://torrentio.strem.fun/language=telugu|qualityfilter=1080p,720p,480p|sizefilter=15/manifest.json",
       "configureUrl": "https://torrentio.strem.fun/configure",
-      "notes": "Pre-configured for Telugu (te) audio streams only"
+      "notes": "Pre-configured for Telugu (te) audio streams only (1080p/720p/480p, max 15GB)"
     },
     {
       "name": "MediaFusion (ElfHosted)",

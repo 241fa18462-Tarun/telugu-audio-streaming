@@ -33,7 +33,7 @@ This repository is configured strictly for **Telugu (`te`) audio only** across *
    - **Telugu Audio Only Hub (This Repo):** `https://raw.githubusercontent.com/241fa18462-Tarun/telugu-audio-streaming/main/stremio/manifest.json`
    - **IndiaStreams:** `https://indiastreams.rdata.in/manifest.json`
    - **AIOStreams (ElfHosted):** `https://aiostreams.elfhosted.com/manifest.json` (configure at `https://aiostreams.elfhosted.com/configure`)
-   - **Torrentio:** `https://torrentio.strem.fun/manifest.json` (configure at `https://torrentio.strem.fun/configure`)
+   - **Torrentio:** `https://torrentio.strem.fun/language=telugu|qualityfilter=1080p,720p,480p|sizefilter=15/manifest.json` (configure at `https://torrentio.strem.fun/configure`)
    - **MediaFusion (ElfHosted):** `https://mediafusion.elfhosted.com/manifest.json`
    - **Comet (ElfHosted):** `https://comet.elfhosted.com/manifest.json`
    - **WebStreamr:** `https://webstreamr.hayd.uk/manifest.json`
