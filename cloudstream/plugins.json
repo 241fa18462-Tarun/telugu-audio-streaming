@@ -1,0 +1,723 @@
+﻿[
+    {
+        "iconUrl":  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/heads/master/Logos/MoviezwapProvider/icon.png",
+        "fileHash":  "sha256-5d8fae1c94925bff9dadc1bc7a060f41f6b20d44373bf073dfb70beb4680f4f3",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+        "fileSize":  40232,
+        "status":  1,
+        "language":  "te",
+        "authors":  [
+                        "NivinCNC"
+                    ],
+        "tvTypes":  [
+                        "Movie"
+                    ],
+        "version":  34,
+        "internalName":  "MoviezwapProvider",
+        "description":  "Telugu Movies Provider - Moviezwap",
+        "url":  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MoviezwapProvider.cs3",
+        "name":  "MoviezwapProvider"
+    },
+    {
+        "iconUrl":  "https://play-lh.googleusercontent.com/zVq_wAus2snoO-ggyI6IomlsCzfybAozQOGYpBrv71r1--rOYOYWsr_N7DWwVp9t7ro=s248-rw",
+        "fileHash":  "sha256-4a1474b52b790646d88626856feb1f34aa7f549b0f3e7ded19887b338cf12c20",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+        "fileSize":  63369,
+        "status":  1,
+        "language":  "ta",
+        "authors":  [
+                        "NivinCNC"
+                    ],
+        "tvTypes":  [
+                        "TvSeries",
+                        "Movie",
+                        "Anime"
+                    ],
+        "version":  37,
+        "internalName":  "XonProvider",
+        "description":  "Xon Provider for Anime and Cartoons - Tamil, Hindi, Telugu, English, Japanese",
+        "url":  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/XonProvider.cs3",
+        "name":  "XonProvider"
+    },
+    {
+        "iconUrl":  "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/CNC%20Verse/icon.png",
+        "fileHash":  "sha256-7163e5cf6c0653b796af364045e86fcb075ec2d532dca502aeba1d9040aae7e6",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+        "fileSize":  95033,
+        "status":  1,
+        "language":  "ta",
+        "authors":  [
+                        "NivinCNC"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries"
+                    ],
+        "version":  117,
+        "internalName":  "CNC Verse",
+        "description":  "Netflix, PrimeVideo, Disney+ Hotstar Contents in Multiple Languages",
+        "url":  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CNC Verse.cs3",
+        "name":  "CNC Verse"
+    },
+    {
+        "iconUrl":  "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/CNC%20Verse%20Mobile/logo.jpeg",
+        "fileHash":  "sha256-7a68bbe1c984cd73b2c52867a8dba5ca2d67f87861c399e8f67a7908c85cbad0",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+        "fileSize":  100194,
+        "status":  1,
+        "language":  "ta",
+        "authors":  [
+                        "NivinCNC"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries"
+                    ],
+        "version":  15,
+        "internalName":  "CNC Verse Mobile",
+        "description":  "NetMirror Mobile API",
+        "url":  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CNC Verse Mobile.cs3",
+        "name":  "CNC Verse Mobile"
+    },
+    {
+        "iconUrl":  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/heads/master/Logos/EinthusanProvider/icon.png",
+        "fileHash":  "sha256-39a69881966cbb1fdd2e0a9cbc2bde9769f299a1bf911216fc5cfd8f0e8e2add",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+        "fileSize":  40185,
+        "status":  1,
+        "language":  "ta",
+        "authors":  [
+                        "NivinCNC"
+                    ],
+        "tvTypes":  [
+                        "Movie"
+                    ],
+        "version":  39,
+        "internalName":  "EinthusanProvider",
+        "description":  "Indian Multi-language HD Provider",
+        "url":  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/EinthusanProvider.cs3",
+        "name":  "EinthusanProvider"
+    },
+    {
+        "iconUrl":  "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/MovieBoxProvider/icon.png",
+        "fileHash":  "sha256-9f43d159fa470ec85664827dfce4d0cacab4abd1b92027b3bb6d7f16b653e662",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+        "fileSize":  96133,
+        "status":  1,
+        "language":  "ta",
+        "authors":  [
+                        "NivinCNC"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries"
+                    ],
+        "version":  56,
+        "internalName":  "MovieBoxProvider",
+        "description":  "Multi Language Movies and Series Provider",
+        "url":  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MovieBoxProvider.cs3",
+        "name":  "MovieBoxProvider"
+    },
+    {
+        "iconUrl":  "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/MovieBoxProviderIN/icon.png",
+        "fileHash":  "sha256-33e5375e2ab72bbac7d8cad431157c829155a417aab79439bbd6d926d24aaf6d",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+        "fileSize":  93561,
+        "status":  1,
+        "language":  "ta",
+        "authors":  [
+                        "NivinCNC"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries"
+                    ],
+        "version":  58,
+        "internalName":  "MovieBoxProviderIN",
+        "description":  "Multi Language Movies and Series Provider (Local homepage based on region)",
+        "url":  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MovieBoxProviderIN.cs3",
+        "name":  "MovieBoxProviderIN"
+    },
+    {
+        "iconUrl":  "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/CastleTvProvider/icon.png",
+        "fileHash":  "sha256-c73c67b7443f3264cf9ee4bce79091e25e222362bbe15fe42ec6aed9f388fdf7",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+        "fileSize":  88396,
+        "status":  1,
+        "language":  "ta",
+        "authors":  [
+                        "NivinCNC"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries"
+                    ],
+        "version":  48,
+        "internalName":  "CastleTvProvider",
+        "description":  "Castle TV Movies and Series Provider (Play in VLC or MPV for multi-audio support)",
+        "url":  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CastleTvProvider.cs3",
+        "name":  "CastleTvProvider"
+    },
+    {
+        "iconUrl":  "https://play-lh.googleusercontent.com/7geBQBtW_yN70BU81Oi2SoZvYsj5VoYrI4FmUNdqWQlchtExJb7XE_1BQysGzgJ6mBU",
+        "fileHash":  "sha256-db03d09c0ad9035dd2ff0a174e15afde88eeca3f0984854fbcb13537d170ec44",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+        "fileSize":  65097,
+        "status":  1,
+        "language":  "ta",
+        "authors":  [
+                        "NivinCNC"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries",
+                        "Anime"
+                    ],
+        "version":  36,
+        "internalName":  "StreamFlixProvider",
+        "description":  "StreamFlix Multi Language Movies and Series Provider",
+        "url":  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/StreamFlixProvider.cs3",
+        "name":  "StreamFlixProvider"
+    },
+    {
+        "iconUrl":  "https://github.com/SaurabhKaperwan/CSX/raw/refs/heads/master/VegaMovies/icon.jpg",
+        "fileHash":  "sha256-9c948bed9c142bdcd2f14bf5586c17159e92179738590bbaa2490bd13dcfa43b",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+        "fileSize":  63242,
+        "status":  1,
+        "language":  "hi",
+        "authors":  [
+                        "megix",
+                        "NivinCNC"
+                    ],
+        "tvTypes":  [
+                        "TvSeries",
+                        "Movie",
+                        "AsianDrama",
+                        "Anime"
+                    ],
+        "version":  3,
+        "internalName":  "VegaMoviesProvider",
+        "description":  "VegaMovies and Rogmovies: Bollywood, Hollywood, dubbed movies, series, anime and K-dramas",
+        "url":  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/VegaMoviesProvider.cs3",
+        "name":  "VegaMoviesProvider"
+    },
+    {
+        "iconUrl":  "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/DoFlixProvider/icon.png",
+        "fileHash":  "sha256-9861bea92fb9545549955e2d6cb92888c72d0bb606cc0f1f509f9b09344fec54",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+        "fileSize":  98984,
+        "status":  1,
+        "language":  "ta",
+        "authors":  [
+                        "NivinCNC"
+                    ],
+        "tvTypes":  [
+                        "TvSeries",
+                        "Movie"
+                    ],
+        "version":  39,
+        "internalName":  "DoFlixProvider",
+        "description":  "DoFlix Provider for Movies and TV Series",
+        "url":  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/DoFlixProvider.cs3",
+        "name":  "DoFlixProvider"
+    },
+    {
+        "iconUrl":  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/master/Logos/PikashowProvider/logo.png",
+        "fileHash":  "sha256-d66b55f33700d2ca203e81a216b8af2652f69f8ce1925afb1656ec63d5173806",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+        "fileSize":  82155,
+        "status":  1,
+        "language":  "ta",
+        "authors":  [
+                        "NivinCNC"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries"
+                    ],
+        "version":  34,
+        "internalName":  "PikashowProvider",
+        "description":  "Stream movies and series from Pikashow",
+        "url":  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/PikashowProvider.cs3",
+        "name":  "PikashowProvider"
+    },
+    {
+        "iconUrl":  "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/Rtally/icon.png",
+        "fileHash":  "sha256-8615e9594354d9d68bfd7fe588279552f50f78ce2974f565091aee4fea0c3f73",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+        "fileSize":  111339,
+        "status":  1,
+        "language":  "ta",
+        "authors":  [
+                        "Redowan, NivinCNC"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries",
+                        "Anime",
+                        "AnimeMovie",
+                        "AsianDrama"
+                    ],
+        "version":  54,
+        "internalName":  "Rtally",
+        "description":  "Movie and TV Series provider",
+        "url":  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/Rtally.cs3",
+        "name":  "Rtally"
+    },
+    {
+        "url":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/TamilMV.cs3",
+        "status":  1,
+        "version":  7,
+        "name":  "TamilMV",
+        "internalName":  "TamilMV",
+        "authors":  [
+                        "Phisher98"
+                    ],
+        "description":  "Tamil, Telugu, Hindi, Malayalam, Kannada \u0026 English movies (direct stream / magnet / torrent)",
+        "fileSize":  300897,
+        "repositoryUrl":  "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language":  "ta",
+        "tvTypes":  [
+                        "Movie"
+                    ],
+        "iconUrl":  "https://www.1tamilmv.fr/uploads/monthly_2026_04/logo.png.a2fe3a46dd23c8b4b3798642925294b9.png",
+        "apiVersion":  1,
+        "fileHash":  "sha256-8f5236603286afaa602c995f517e4e4570878c31af03ef863caa9f83501be98c"
+    },
+    {
+        "url":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MoviesDrive.cs3",
+        "status":  1,
+        "version":  38,
+        "name":  "MoviesDrive",
+        "internalName":  "MoviesDrive",
+        "authors":  [
+                        "megix",
+                        "Phisher98"
+                    ],
+        "description":  "High Quality Movies and TV Shows",
+        "fileSize":  232666,
+        "repositoryUrl":  "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language":  "hi",
+        "tvTypes":  [
+                        "TvSeries",
+                        "Movie",
+                        "AsianDrama",
+                        "Anime"
+                    ],
+        "iconUrl":  "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/MoviesDrive.png",
+        "apiVersion":  1,
+        "fileHash":  "sha256-f0b912e560ae1e0d5880483ea57037b8c305e7e80c33ed061029b3fc023a916e"
+    },
+    {
+        "url":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/FourKHDHub.cs3",
+        "status":  1,
+        "version":  47,
+        "name":  "FourKHDHub",
+        "internalName":  "FourKHDHub",
+        "authors":  [
+                        "Phisher98"
+                    ],
+        "description":  "4K Movies Extension by HDHUB4U",
+        "fileSize":  230923,
+        "repositoryUrl":  "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language":  "en",
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries"
+                    ],
+        "iconUrl":  "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/4KHDHUB-Bright-Logo.png",
+        "apiVersion":  1,
+        "fileHash":  "sha256-74b560cbed9aae2a17ab524258af8a24d6e0c19ac88169132d9d96de6d6ed199"
+    },
+    {
+        "url":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/UHDmoviesProvider.cs3",
+        "status":  1,
+        "version":  51,
+        "name":  "UHDmoviesProvider",
+        "internalName":  "UHDmoviesProvider",
+        "authors":  [
+                        "Phisher98"
+                    ],
+        "description":  "Indian Multi-language 4K Provider",
+        "fileSize":  222149,
+        "repositoryUrl":  "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language":  "en",
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries"
+                    ],
+        "iconUrl":  "https://raw.githubusercontent.com/LikDev-256/likdev256-tamil-providers/master/UHDmoviesProvider/icon.png",
+        "apiVersion":  1,
+        "fileHash":  "sha256-a722b6f8206bd89e5fbed368a61096a910807b7113d1d1237a5e3d1f555a157a"
+    },
+    {
+        "url":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MultiMoviesProvider.cs3",
+        "status":  1,
+        "version":  58,
+        "name":  "MultiMoviesProvider",
+        "internalName":  "MultiMoviesProvider",
+        "authors":  [
+                        "Phisher98"
+                    ],
+        "description":  "Indian Multi-language HD Provider",
+        "fileSize":  283394,
+        "repositoryUrl":  "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language":  "hi",
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries",
+                        "Anime"
+                    ],
+        "iconUrl":  "https://raw.githubusercontent.com/LikDev-256/likdev256-tamil-providers/master/MultiMoviesProvider/icon.png",
+        "apiVersion":  1,
+        "fileHash":  "sha256-cfe1396064b86556121e98bc09dedd291903484bd59dc3a1daf01ba3d043cd81"
+    },
+    {
+        "url":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ToonHub.cs3",
+        "status":  1,
+        "version":  13,
+        "name":  "ToonHub",
+        "internalName":  "ToonHub",
+        "authors":  [
+                        "Phisher98"
+                    ],
+        "description":  "ToonHub4u Multi Language",
+        "fileSize":  196641,
+        "repositoryUrl":  "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language":  "hi",
+        "tvTypes":  [
+                        "AnimeMovie",
+                        "Anime",
+                        "Cartoon"
+                    ],
+        "iconUrl":  "https://toonhub4u.co/wp-content/uploads/2024/02/Untitled.png",
+        "apiVersion":  1,
+        "fileHash":  "sha256-22204de3c102b33e7c127ec41dba85ab0b5c63bbdccde5d442e235db5614bf0e"
+    },
+    {
+        "url":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Toonstream.cs3",
+        "status":  1,
+        "version":  15,
+        "name":  "Toonstream",
+        "internalName":  "Toonstream",
+        "authors":  [
+                        "Phisher98"
+                    ],
+        "description":  "ToonStream Multi Language",
+        "fileSize":  232376,
+        "repositoryUrl":  "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language":  "hi",
+        "tvTypes":  [
+                        "AnimeMovie",
+                        "Anime",
+                        "Cartoon",
+                        "TvSeries",
+                        "Movie"
+                    ],
+        "iconUrl":  "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/toonstream.png",
+        "apiVersion":  1,
+        "fileHash":  "sha256-a6a6cfe649e54d04fa45b958711a3844686c46a6efb9355299d9dfb1c5b8ad7e"
+    },
+    {
+        "url":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Fivemovierulz.cs3",
+        "status":  1,
+        "version":  16,
+        "name":  "Fivemovierulz",
+        "internalName":  "Fivemovierulz",
+        "authors":  [
+                        "darkdemon",
+                        "Dilip"
+                    ],
+        "description":  "Movies \u0026 Series",
+        "fileSize":  208622,
+        "repositoryUrl":  "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language":  "ta",
+        "tvTypes":  [
+                        "TvSeries",
+                        "Movie"
+                    ],
+        "iconUrl":  "https://i.ibb.co/SwQRhsn/20241016-074942.jpg",
+        "apiVersion":  1,
+        "fileHash":  "sha256-7f006ac938797763b51ca390d1e34b171921b323257ccf2ef36204687127eacd"
+    },
+    {
+        "url":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/HDhub4u.cs3",
+        "status":  1,
+        "version":  63,
+        "name":  "HDhub4u",
+        "internalName":  "HDhub4u",
+        "authors":  [
+                        "Phisher98"
+                    ],
+        "fileSize":  247425,
+        "repositoryUrl":  "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language":  "hi",
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries",
+                        "Anime"
+                    ],
+        "iconUrl":  "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/HDHUB.png",
+        "apiVersion":  1,
+        "fileHash":  "sha256-75365b1f6efe25ade125fb0705d40385b84a0127c3a0a9a95bace5847297c7af"
+    },
+    {
+        "url":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AllMovieLandProvider.cs3",
+        "status":  1,
+        "version":  28,
+        "name":  "AllMovieLandProvider",
+        "internalName":  "AllMovieLandProvider",
+        "authors":  [
+                        "Phisher98"
+                    ],
+        "description":  "Indian MultiLanguage Provider (Mostly Hindi)",
+        "fileSize":  228006,
+        "repositoryUrl":  "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language":  "hi",
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries",
+                        "Cartoon"
+                    ],
+        "iconUrl":  "https://raw.githubusercontent.com/LikDev-256/likdev256-tamil-providers/master/AllMovieLandProvider/icon.png",
+        "apiVersion":  1,
+        "fileHash":  "sha256-01d1b65f4978c00e6c9dd1e17ebcf91780f8eb85a7fa9046835c11c2ab21759a"
+    },
+    {
+        "url":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinemacity.cs3",
+        "status":  1,
+        "version":  38,
+        "name":  "Cinemacity",
+        "internalName":  "Cinemacity",
+        "authors":  [
+                        "Phisher98"
+                    ],
+        "description":  "Watch Movies \u0026 TvSeries (Multi-Lang/Audio)",
+        "fileSize":  311941,
+        "repositoryUrl":  "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language":  "en",
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries"
+                    ],
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=cinemacity.cc\u0026sz=%size%",
+        "apiVersion":  1,
+        "fileHash":  "sha256-85bfb62ebfcdcd6f973f5bbd405a574ed2e54341e9f9429391c36c35bad4eb31"
+    },
+    {
+        "url":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/DudeFilms.cs3",
+        "status":  1,
+        "version":  19,
+        "name":  "DudeFilms",
+        "internalName":  "DudeFilms",
+        "authors":  [
+                        "Phisher98"
+                    ],
+        "description":  "Watch Movies \u0026 TvSeries (Multi-Lang)",
+        "fileSize":  211001,
+        "repositoryUrl":  "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language":  "hi",
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries"
+                    ],
+        "iconUrl":  "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/dudefilms.png",
+        "apiVersion":  1,
+        "fileHash":  "sha256-effc070027be33c36487eaab2a3b0982c36dcb57f9526b185e42e72e4f5430c3"
+    },
+    {
+        "url":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Hindmoviez.cs3",
+        "status":  1,
+        "version":  23,
+        "name":  "Hindmoviez",
+        "internalName":  "Hindmoviez",
+        "authors":  [
+                        "Phisher98"
+                    ],
+        "description":  "Watch Movies \u0026 TvSeries (Multi-Lang)",
+        "fileSize":  235002,
+        "repositoryUrl":  "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language":  "hi",
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries"
+                    ],
+        "iconUrl":  "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/hindmoviez.png",
+        "apiVersion":  1,
+        "fileHash":  "sha256-241e67099d3be7798b48c6bc383608b1e83bbb755a19c80fcda1204b3933f3d8"
+    },
+    {
+        "url":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Desicinemas.cs3",
+        "status":  1,
+        "version":  21,
+        "name":  "Desicinemas",
+        "internalName":  "Desicinemas",
+        "authors":  [
+                        "Phisher98"
+                    ],
+        "description":  "Contains BollyZone",
+        "fileSize":  213935,
+        "repositoryUrl":  "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language":  "hi",
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries"
+                    ],
+        "iconUrl":  "https://t2.gstatic.com/faviconV2?client=SOCIAL\u0026type=FAVICON\u0026fallback_opts=TYPE,SIZE,URL\u0026url=https://desicinemas.to\u0026size=%size%",
+        "apiVersion":  1,
+        "fileHash":  "sha256-465751fb205cf470d041695b2f8a48cfa483656eb8d069226932b79a1f17929b"
+    },
+    {
+        "url":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/IStreamFlare.cs3",
+        "status":  1,
+        "version":  13,
+        "name":  "IStreamFlare",
+        "internalName":  "IStreamFlare",
+        "authors":  [
+                        "Phisher98"
+                    ],
+        "description":  "Movies/Series/Anime",
+        "fileSize":  347389,
+        "repositoryUrl":  "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language":  "hi",
+        "tvTypes":  [
+                        "AsianDrama",
+                        "TvSeries",
+                        "Anime",
+                        "Movie",
+                        "Cartoon",
+                        "AnimeMovie"
+                    ],
+        "iconUrl":  "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/streamflare.png",
+        "apiVersion":  1,
+        "fileHash":  "sha256-622f5f312c1ee43af08557cc431d2084d7ef9d194317027b9bbd51458cda6a2a"
+    },
+    {
+        "url":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeDekhoProvider.cs3",
+        "status":  1,
+        "version":  77,
+        "name":  "AnimeDekhoProvider",
+        "internalName":  "AnimeDekhoProvider",
+        "authors":  [
+                        "Phisher98"
+                    ],
+        "description":  "Includes AnimeDekho,OnePace(DUB,SUB) and HindiSubAnime",
+        "fileSize":  290478,
+        "repositoryUrl":  "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language":  "hi",
+        "tvTypes":  [
+                        "AnimeMovie",
+                        "Anime",
+                        "Cartoon"
+                    ],
+        "iconUrl":  "https://animedekho.tv/wp-content/uploads/2026/10/AnimeDekho-Logo.png",
+        "apiVersion":  1,
+        "fileHash":  "sha256-eb77d5bcb38e92f1825ee0e81a2d93d411d89fe5b75154e3c3533b561eb06b16"
+    },
+    {
+        "url":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animedubhindi.cs3",
+        "status":  1,
+        "version":  12,
+        "name":  "Animedubhindi",
+        "internalName":  "Animedubhindi",
+        "authors":  [
+                        "Phisher98"
+                    ],
+        "description":  "Anime in Multi Lang",
+        "fileSize":  194222,
+        "repositoryUrl":  "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language":  "hi",
+        "tvTypes":  [
+                        "AnimeMovie",
+                        "Anime",
+                        "Cartoon"
+                    ],
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=animedubhindi.cc\u0026sz=%size%",
+        "apiVersion":  1,
+        "fileHash":  "sha256-7e57ee20704cdb713501ef3f4901d50ab6efb2ae828896ec5b0f143824736aad"
+    },
+    {
+        "url":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anizone.cs3",
+        "status":  1,
+        "version":  18,
+        "name":  "Anizone",
+        "internalName":  "Anizone",
+        "authors":  [
+                        "ycngmn"
+                    ],
+        "description":  "Anizone.to streams latest anime content in multiple language.",
+        "fileSize":  255281,
+        "repositoryUrl":  "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language":  "en",
+        "tvTypes":  [
+                        "Anime"
+                    ],
+        "iconUrl":  "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/anizone.png",
+        "apiVersion":  1,
+        "fileHash":  "sha256-76afd861383ab4ed2e6fd45fe5a1bf562381a65ae5e7729f5c391ea1ee694612"
+    },
+    {
+        "url":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
+        "status":  1,
+        "version":  744,
+        "name":  "StreamPlay",
+        "internalName":  "StreamPlay",
+        "authors":  [
+                        "Phisher98",
+                        "Hexated"
+                    ],
+        "description":  "#1 best extension based on MultiAPI",
+        "fileSize":  2556036,
+        "repositoryUrl":  "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language":  "en",
+        "tvTypes":  [
+                        "AsianDrama",
+                        "TvSeries",
+                        "Anime",
+                        "Movie",
+                        "Cartoon",
+                        "AnimeMovie"
+                    ],
+        "iconUrl":  "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
+        "apiVersion":  1,
+        "fileHash":  "sha256-2929ba9328205e460080bce13412983845a11b701f3d1ede5130d35207d1edaa"
+    },
+    {
+        "url":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/TorraStream.cs3",
+        "status":  1,
+        "version":  105,
+        "name":  "TorraStream",
+        "internalName":  "TorraStream",
+        "authors":  [
+                        "Phisher98"
+                    ],
+        "description":  "#1 Best Extension – MultiAPI-Based with 4K Torrent Support (Debian) Use Extension Settings",
+        "fileSize":  437688,
+        "repositoryUrl":  "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language":  "en",
+        "tvTypes":  [
+                        "Movie",
+                        "Torrent",
+                        "AsianDrama",
+                        "TvSeries",
+                        "Anime"
+                    ],
+        "iconUrl":  "https://torrentio.strem.fun/images/logo_v1.png",
+        "apiVersion":  1,
+        "fileHash":  "sha256-d81c95417e032e2c838131ddb120781e29ce3bf9e7e06b0da0fd3c1847a3e7a2"
+    }
+]

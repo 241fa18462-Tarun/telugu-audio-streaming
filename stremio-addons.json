@@ -1,0 +1,77 @@
+{
+  "name": "Telugu #1 & Multi-Audio Dubbed Stremio / Nuvio Addon Config",
+  "audioPreferences": {
+    "primaryLanguage": "te",
+    "languagePriority": [
+      "te",
+      "hi",
+      "ta",
+      "ml",
+      "kn",
+      "en",
+      "ja"
+    ],
+    "includeMultiAudio": true,
+    "includeDualAudio": true,
+    "aiostreamsSortOrder": [
+      "language:telugu",
+      "regex:(?i)\\b(telugu|tel|\\bte\\b)\\b",
+      "regex:(?i)\\b(multi[-\\s]?audio|dual[-\\s]?audio|multi[-\\s]?lang)\\b",
+      "language:hindi",
+      "language:tamil",
+      "language:english",
+      "resolution",
+      "quality"
+    ]
+  },
+  "catalogAddons": [
+    {
+      "name": "IndiaStreams",
+      "type": "catalog",
+      "manifestUrl": "https://indiastreams.rdata.in/manifest.json",
+      "languages": ["te", "hi", "ta", "ml", "kn"],
+      "notes": "Trending and new Indian OTT releases across Telugu and multi-language regional catalogs"
+    },
+    {
+      "name": "Stremio South Indian Movies",
+      "type": "catalog",
+      "repoUrl": "https://github.com/gauthumj/Stremio-South-Indian-Movies-Addon",
+      "languages": ["te", "ta", "ml"],
+      "notes": "Dedicated TMDB catalog for Telugu, Tamil, and Malayalam movies and shows"
+    },
+    {
+      "name": "TFI Movies (YouTube Catalog)",
+      "type": "catalog",
+      "configureUrl": "https://vercel.app",
+      "languages": ["te"],
+      "notes": "1,200+ official full-length Telugu and Telugu-dubbed films hosted on YouTube"
+    }
+  ],
+  "streamAddons": [
+    {
+      "name": "AIOStreams (ElfHosted)",
+      "type": "wrapper-filter",
+      "configureUrl": "https://elfhosted.com",
+      "wraps": ["Torrentio", "MediaFusion", "Comet", "WebStreamr"],
+      "notes": "Set Preferred Languages = Telugu first, followed by Multi-Audio, Hindi, Tamil, English; never exclude multi-audio so dubbed packs still appear"
+    },
+    {
+      "name": "MediaFusion (ElfHosted)",
+      "type": "streams-catalog",
+      "configureUrl": "https://elfhosted.com",
+      "notes": "Enable Telugu + Indian/South Indian catalogs and multi-audio streams in configuration before clicking Install"
+    },
+    {
+      "name": "Comet (ElfHosted)",
+      "type": "streams",
+      "configureUrl": "https://elfhosted.com",
+      "notes": "Set Telugu as #1 preferred language and keep Multi-Audio enabled"
+    },
+    {
+      "name": "WebStreamr",
+      "type": "direct-http",
+      "configureUrl": "https://hayd.uk",
+      "notes": "Direct .mp4 / .m3u8 HTTP links including multi-audio Indian servers"
+    }
+  ]
+}
