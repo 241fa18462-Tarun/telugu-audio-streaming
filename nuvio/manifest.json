@@ -366,6 +366,111 @@
             "contentLanguage": [
                 "te"
             ]
+        },
+        {
+            "id": "cncverse",
+            "name": "CNCVerse",
+            "description": "CNCVerse Telugu & Indian streaming provider",
+            "version": "1.0.0",
+            "author": "Tarun",
+            "supportedTypes": [
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/cncverse.js",
+            "enabled": true,
+            "formats": [
+                "m3u8",
+                "mp4"
+            ],
+            "logo": "",
+            "contentLanguage": [
+                "te"
+            ]
+        },
+        {
+            "id": "nuvibox",
+            "name": "Nuvibox",
+            "description": "Nuvibox Telugu audio only streaming provider",
+            "version": "1.0.0",
+            "author": "Tarun",
+            "supportedTypes": [
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/nuvibox.js",
+            "enabled": true,
+            "formats": [
+                "m3u8",
+                "mp4"
+            ],
+            "logo": "",
+            "contentLanguage": [
+                "te"
+            ]
+        },
+        {
+            "id": "comet",
+            "name": "Comet",
+            "description": "Comet Telugu audio only streaming provider",
+            "version": "1.0.0",
+            "author": "Tarun",
+            "supportedTypes": [
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/comet.js",
+            "enabled": true,
+            "formats": [
+                "mkv",
+                "mp4"
+            ],
+            "logo": "",
+            "contentLanguage": [
+                "te"
+            ]
+        },
+        {
+            "id": "webstreamr",
+            "name": "WebStreamr",
+            "description": "WebStreamr direct HTTP streams (Telugu filtered)",
+            "version": "1.0.0",
+            "author": "Tarun",
+            "supportedTypes": [
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/webstreamr.js",
+            "enabled": true,
+            "formats": [
+                "mp4",
+                "m3u8"
+            ],
+            "logo": "",
+            "contentLanguage": [
+                "te"
+            ]
+        },
+        {
+            "id": "peerflix",
+            "name": "Peerflix",
+            "description": "Peerflix Telugu audio filtered streams",
+            "version": "1.0.0",
+            "author": "Tarun",
+            "supportedTypes": [
+                "movie",
+                "tv"
+            ],
+            "filename": "providers/peerflix.js",
+            "enabled": true,
+            "formats": [
+                "mkv",
+                "mp4"
+            ],
+            "logo": "",
+            "contentLanguage": [
+                "te"
+            ]
         }
     ]
 }
