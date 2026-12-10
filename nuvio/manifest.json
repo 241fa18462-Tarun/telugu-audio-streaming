@@ -202,26 +202,6 @@
             ]
         },
         {
-            "id": "uhdmovies",
-            "name": "UHDMovies",
-            "description": "UHD Movies streaming with multiple resolution",
-            "version": "1.2.0",
-            "author": "Nuvio Team",
-            "supportedTypes": [
-                "movie",
-                "tv"
-            ],
-            "filename": "providers/uhdmovies.js",
-            "enabled": true,
-            "formats": [
-                "mkv"
-            ],
-            "logo": "https://www.google.com/s2/favicons?domain=uhdmovies.pink&sz=128",
-            "contentLanguage": [
-                "te"
-            ]
-        },
-        {
             "id": "moviesmod",
             "name": "MoviesMod",
             "description": "Movie and TV show streams from MoviesMod with multiple quality options",
@@ -340,111 +320,6 @@
                 "m3u8"
             ],
             "logo": "https://www.google.com/s2/favicons?domain=4khdhub.click&sz=128",
-            "contentLanguage": [
-                "te"
-            ]
-        },
-        {
-            "id": "hdhub4u",
-            "name": "HDHub4u",
-            "description": "Direct links from HDHub4u with high-speed download support",
-            "version": "1.1.0",
-            "author": "Chole Bhature",
-            "supportedTypes": [
-                "movie",
-                "tv"
-            ],
-            "filename": "providers/hdhub4u.js",
-            "enabled": true,
-            "formats": [
-                "mp4",
-                "m3u8"
-            ],
-            "logo": "https://www.google.com/s2/favicons?domain=new6.hdhub4u.fo&sz=128",
-            "contentLanguage": [
-                "te"
-            ]
-        },
-        {
-            "id": "multimovies",
-            "name": "MultiMovies",
-            "description": "MultiMovies fast streaming servers with direct embeds and dual audio support",
-            "version": "1.0.0",
-            "author": "Chole Bhature",
-            "supportedTypes": [
-                "movie",
-                "tv"
-            ],
-            "filename": "providers/multimovies.js",
-            "enabled": true,
-            "formats": [
-                "m3u8",
-                "mp4"
-            ],
-            "logo": "https://www.google.com/s2/favicons?domain=multimovies.garden&sz=128",
-            "contentLanguage": [
-                "te"
-            ]
-        },
-        {
-            "id": "toonstream",
-            "name": "ToonStream",
-            "description": "ToonStream direct anime and cartoon streaming with Hindi and English dubs",
-            "version": "1.0.0",
-            "author": "Chole Bhature",
-            "supportedTypes": [
-                "movie",
-                "tv"
-            ],
-            "filename": "providers/toonstream.js",
-            "enabled": true,
-            "formats": [
-                "m3u8",
-                "mp4"
-            ],
-            "logo": "https://www.google.com/s2/favicons?domain=toonstream.us&sz=128",
-            "contentLanguage": [
-                "te"
-            ]
-        },
-        {
-            "id": "vegamovies",
-            "name": "VegaMovies",
-            "description": "VegaMovies stream provider",
-            "version": "1.0.0",
-            "author": "Chole Bhature",
-            "supportedTypes": [
-                "movie",
-                "tv"
-            ],
-            "filename": "providers/vegamovies.js",
-            "enabled": true,
-            "formats": [
-                "mp4",
-                "m3u8"
-            ],
-            "logo": "",
-            "contentLanguage": [
-                "te"
-            ]
-        },
-        {
-            "id": "desiflix",
-            "name": "DesiFlix",
-            "description": "DesiFlix stream provider",
-            "version": "1.0.0",
-            "author": "Chole Bhature",
-            "supportedTypes": [
-                "movie",
-                "tv"
-            ],
-            "filename": "providers/desiflix.js",
-            "enabled": true,
-            "formats": [
-                "mp4",
-                "m3u8"
-            ],
-            "logo": "",
             "contentLanguage": [
                 "te"
             ]

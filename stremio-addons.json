@@ -30,28 +30,26 @@
       "notes": "Static Stremio/Nuvio Telugu-only catalog addon hosted directly in this repository"
     },
     {
+      "name": "AIOMetadata (Custom)",
+      "type": "catalog-meta",
+      "manifestUrl": "https://aiometadata.elfhosted.com/stremio/90891ec1-2abf-416e-95d5-e473a6196cfe/manifest.json",
+      "languages": ["te"],
+      "notes": "Custom AIOMetadata ElfHosted manifest"
+    },
+    {
       "name": "IndiaStreams",
       "type": "catalog",
       "manifestUrl": "https://indiastreams.rdata.in/manifest.json",
       "languages": ["te"],
       "notes": "Enable Telugu catalog only"
-    },
-    {
-      "name": "Stremio South Indian Movies",
-      "type": "catalog",
-      "repoUrl": "https://github.com/gauthumj/Stremio-South-Indian-Movies-Addon",
-      "languages": ["te"],
-      "notes": "Dedicated TMDB catalog for Telugu movies and shows"
     }
   ],
   "streamAddons": [
     {
-      "name": "AIOStreams (ElfHosted)",
-      "type": "wrapper-filter",
-      "manifestUrl": "https://aiostreams.elfhosted.com/manifest.json",
-      "configureUrl": "https://aiostreams.elfhosted.com/configure",
-      "wraps": ["Torrentio", "MediaFusion", "Comet", "WebStreamr"],
-      "notes": "Set Required / Preferred Language = Telugu (te) only; exclude non-Telugu-only streams"
+      "name": "CNCVerse (Custom)",
+      "type": "streams-catalog",
+      "manifestUrl": "https://cncverse.dpdns.org/u/p_xjoip0qcm5ts/manifest.json",
+      "notes": "Custom CNCVerse Stremio addon manifest"
     },
     {
       "name": "Torrentio (Telugu Only)",
@@ -61,25 +59,29 @@
       "notes": "Pre-configured for Telugu (te) audio streams only (1080p/720p/480p, max 15GB)"
     },
     {
-      "name": "MediaFusion (ElfHosted)",
-      "type": "streams-catalog",
-      "manifestUrl": "https://mediafusion.elfhosted.com/manifest.json",
-      "configureUrl": "https://mediafusion.elfhosted.com/configure",
-      "notes": "Enable Telugu catalog and Telugu audio streams only"
-    },
-    {
-      "name": "Comet (ElfHosted)",
+      "name": "Nuvibox (Telugu Only)",
       "type": "streams",
-      "manifestUrl": "https://comet.elfhosted.com/manifest.json",
-      "configureUrl": "https://comet.elfhosted.com/configure",
-      "notes": "Set Telugu (te) only in language preferences"
+      "manifestUrl": "https://m.nuvibox.workers.dev/c/qualities=1080p,2160p,360p,480p,720p|langs=telugu|sort=quality_desc/manifest.json",
+      "notes": "Custom Nuvibox Workers manifest filtered for Telugu audio"
     },
     {
-      "name": "WebStreamr",
+      "name": "Comet (Telugu Only)",
+      "type": "streams",
+      "manifestUrl": "https://comet.elfhosted.com/eyJtYXhSZXN1bHRzUGVyUmVzb2x1dGlvbiI6MCwibWF4U2l6ZSI6MTA3Mzc0MTgyNDAsImNhY2hlZE9ubHkiOmZhbHNlLCJzb3J0Q2FjaGVkVW5jYWNoZWRUb2dldGhlciI6ZmFsc2UsInJlbW92ZVRyYXNoIjp0cnVlLCJyZXN1bHRGb3JtYXQiOlsiYWxsIl0sImRlYnJpZFNlcnZpY2VzIjpbXSwiZW5hYmxlVG9ycmVudCI6ZmFsc2UsImRlZHVwbGljYXRlU3RyZWFtcyI6ZmFsc2UsInNjcmFwZURlYnJpZEFjY291bnRUb3JyZW50cyI6ZmFsc2UsImRlYnJpZFN0cmVhbVByb3h5UGFzc3dvcmQiOiIiLCJsYW5ndWFnZXMiOnsicmVxdWlyZWQiOlsidGUiXSwiYWxsb3dlZCI6WyJ0ZSJdLCJleGNsdWRlIjpbInRlIl0sInByZWZlcnJlZCI6WyJ0ZSJdfSwicmVzb2x1dGlvbnMiOnsicjIxNjBwIjpmYWxzZSwicjE0NDBwIjpmYWxzZSwicjU3NnAiOmZhbHNlLCJyMzYwcCI6ZmFsc2UsInIyNDBwIjpmYWxzZSwidW5rbm93biI6ZmFsc2V9LCJvcHRpb25zIjp7InJlbW92ZV9yYW5rc191bmRlciI6LTEwMDAwMDAwMDAwLCJhbGxvd19lbmdsaXNoX2luX2xhbmd1YWdlcyI6ZmFsc2UsInJlbW92ZV91bmtub3duX2xhbmd1YWdlcyI6dHJ1ZX19/manifest.json",
+      "configureUrl": "https://comet.elfhosted.com/configure",
+      "notes": "Custom Comet ElfHosted manifest configured for Telugu (te)"
+    },
+    {
+      "name": "WebStreamr (Custom)",
       "type": "direct-http",
-      "manifestUrl": "https://webstreamr.hayd.uk/manifest.json",
-      "configureUrl": "https://webstreamr.hayd.uk/configure",
-      "notes": "Direct .mp4 / .m3u8 HTTP links filtered for Telugu audio"
+      "manifestUrl": "https://87d6a6ef6b58-webstreamrmbg.baby-beamup.club/%7B%22multi%22%3A%22on%22%2C%22mediaFlowProxyUrl%22%3A%22%22%2C%22mediaFlowProxyPassword%22%3A%22%22%7D/manifest.json",
+      "notes": "Custom WebStreamr direct HTTP manifest"
+    },
+    {
+      "name": "Peerflix (Custom)",
+      "type": "streams",
+      "manifestUrl": "https://addon.peerflix.mov/enc_BHyzXEPq-2lw-LZHsLQjYjLaYuO82NIepI-wmBqkqHiQO_WGFDWJErWk542dsGQvIH229foy1KO-eJRgKqbzudTTJ6TNsZGckrBpVePB4ArWGjw91BxYHNMZSjE6WWepTCNAq5CNZWhYsR4hzB6LjJGcnEm8bAHyOAyAa4-NYEkFxSqnxQh4oKI53lWBb9ltpcH7kQvE_7Wo/manifest.json",
+      "notes": "Custom Peerflix Stremio addon manifest"
     }
   ]
 }
