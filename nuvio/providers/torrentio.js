@@ -104,7 +104,11 @@ function getStreams(tmdbId, mediaType, season, episode) {
     if (!imdbId)
       imdbId = tmdbId;
     var debridSegment = getDebridPathSegment();
-    var debridPath = debridSegment ? debridSegment + "/" : "";
+    var configParts = ["language=telugu"];
+    if (debridSegment) {
+      configParts.push(debridSegment);
+    }
+    var debridPath = configParts.join("|") + "/";
     var streamType = isSeries ? "series" : "movie";
     var streamId = isSeries ? imdbId + ":" + (season || 1) + ":" + (episode || 1) : imdbId;
     var torrentioUrl = TORRENTIO_API + "/" + debridPath + "stream/" + streamType + "/" + streamId + ".json";
@@ -117,7 +121,12 @@ function getStreams(tmdbId, mediaType, season, episode) {
       return [];
     }
     var results = [];
-    var streamsList = torrentioData.streams.slice(0, 15);
+    var streamsList = torrentioData.streams.filter(function(s) {
+      if (!s)
+        return false;
+      var txt = ((s.title || "") + " " + (s.name || "")).toUpperCase();
+      return txt.includes("TELUGU") || /\bTEL\b/.test(txt) || /\bTE\b/.test(txt) || txt.includes("\u0C24\u0C46\u0C32\u0C41\u0C17\u0C41");
+    }).slice(0, 15);
     for (var i = 0; i < streamsList.length; i++) {
       var stream = streamsList[i];
       if (!stream)

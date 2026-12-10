@@ -54,11 +54,11 @@
       "notes": "Set Required / Preferred Language = Telugu (te) only; exclude non-Telugu-only streams"
     },
     {
-      "name": "Torrentio",
+      "name": "Torrentio (Telugu Only)",
       "type": "streams",
-      "manifestUrl": "https://torrentio.strem.fun/manifest.json",
+      "manifestUrl": "https://torrentio.strem.fun/language=telugu/manifest.json",
       "configureUrl": "https://torrentio.strem.fun/configure",
-      "notes": "Filter / prioritize Telugu (te) audio streams only"
+      "notes": "Pre-configured for Telugu (te) audio streams only"
     },
     {
       "name": "MediaFusion (ElfHosted)",
