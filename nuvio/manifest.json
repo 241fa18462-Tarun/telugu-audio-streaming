@@ -1,17 +1,11 @@
 {
     "manifestVersion": 1,
-    "name": "Telugu #1 & Multi-Audio Dubbed Nuvio Repo",
+    "name": "Telugu Audio Only Nuvio Repo",
     "version": "1.1.0",
-    "description": "Curated Nuvio provider repository with Telugu (te) as #1 audio preference across all multi-language dubbed movies, series, and anime.",
+    "description": "Curated Nuvio provider repository for Telugu (te) audio only.",
     "defaultLanguage": "te",
     "preferredLanguages": [
-        "te",
-        "hi",
-        "ta",
-        "ml",
-        "kn",
-        "en",
-        "ja"
+        "te"
     ],
     "scrapers": [
         {
@@ -31,13 +25,7 @@
             ],
             "logo": "https://mallumv.life/favicon.ico",
             "contentLanguage": [
-                "te",
-                "ta",
-                "hi",
-                "ml",
-                "kn",
-                "en",
-                "ja"
+                "te"
             ]
         },
         {
@@ -58,13 +46,7 @@
             ],
             "logo": "https://moviebox.ph/favicon.ico",
             "contentLanguage": [
-                "te",
-                "en",
-                "hi",
-                "ta",
-                "ml",
-                "kn",
-                "ja"
+                "te"
             ]
         },
         {
@@ -85,13 +67,7 @@
             ],
             "logo": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/movieblast.png",
             "contentLanguage": [
-                "te",
-                "hi",
-                "en",
-                "ta",
-                "ml",
-                "kn",
-                "ja"
+                "te"
             ]
         },
         {
@@ -109,13 +85,7 @@
             "hasSettings": true,
             "logo": "https://net22.cc/favicon.ico",
             "contentLanguage": [
-                "te",
-                "en",
-                "hi",
-                "ta",
-                "ml",
-                "kn",
-                "ja"
+                "te"
             ],
             "disabledPlatforms": [
                 "ios"
@@ -139,16 +109,7 @@
             ],
             "logo": "https://www.google.com/s2/favicons?domain=cinema-city.pl&sz=128",
             "contentLanguage": [
-                "te",
-                "en",
-                "hi",
-                "ta",
-                "id",
-                "pl",
-                "ar",
-                "ml",
-                "kn",
-                "ja"
+                "te"
             ]
         },
         {
@@ -169,13 +130,7 @@
             ],
             "logo": "https://static.hbayy.com/simple-blog-13/prod/_nuxt/big-logo.DESZ4mBj.png",
             "contentLanguage": [
-                "te",
-                "en",
-                "hi",
-                "ta",
-                "ml",
-                "kn",
-                "ja"
+                "te"
             ]
         },
         {
@@ -195,13 +150,7 @@
             ],
             "logo": "https://www.google.com/s2/favicons?domain=allmovieland.one&sz=128",
             "contentLanguage": [
-                "te",
-                "en",
-                "hi",
-                "ta",
-                "ml",
-                "kn",
-                "ja"
+                "te"
             ]
         },
         {
@@ -221,13 +170,7 @@
             ],
             "logo": "https://streamflix.app/assets/images/logo-text-148x72.png",
             "contentLanguage": [
-                "te",
-                "en",
-                "hi",
-                "ta",
-                "ml",
-                "kn",
-                "ja"
+                "te"
             ]
         },
         {
@@ -247,13 +190,7 @@
             ],
             "logo": "https://www.google.com/s2/favicons?domain=uhdmovies.pink&sz=128",
             "contentLanguage": [
-                "te",
-                "en",
-                "hi",
-                "ta",
-                "ml",
-                "kn",
-                "ja"
+                "te"
             ]
         },
         {
@@ -273,13 +210,7 @@
             ],
             "logo": "https://www.google.com/s2/favicons?domain=moviesmod.farm&sz=128",
             "contentLanguage": [
-                "te",
-                "en",
-                "hi",
-                "ta",
-                "ml",
-                "kn",
-                "ja"
+                "te"
             ]
         },
         {
@@ -299,150 +230,8 @@
             ],
             "logo": "https://www.google.com/s2/favicons?domain=dooflix.org&sz=128",
             "contentLanguage": [
-                "te",
-                "en",
-                "hi",
-                "ta",
-                "ml",
-                "kn",
-                "ja"
+                "te"
             ]
-        },
-        {
-            "id": "showbox",
-            "name": "ShowBox",
-            "description": "ShowBox streaming with multiple quality options and versions",
-            "version": "1.0.0",
-            "author": "Nuvio Team",
-            "supportedTypes": [
-                "movie",
-                "tv"
-            ],
-            "filename": "providers/showbox.js",
-            "enabled": true,
-            "hasSettings": true,
-            "formats": [
-                "mp4",
-                "mkv"
-            ],
-            "logo": "https://raw.githubusercontent.com/tapframe/nuvio-providers/main/Assets/Logo-2.png",
-            "contentLanguage": [
-                "te",
-                "en",
-                "hi",
-                "ta",
-                "ml",
-                "kn",
-                "ja"
-            ]
-        },
-        {
-            "id": "anizone",
-            "name": "AniZone",
-            "description": "AniZone high-quality anime streaming with multi-audio and soft subtitles",
-            "version": "1.0.0",
-            "author": "Nuvio Team",
-            "supportedTypes": [
-                "movie",
-                "tv"
-            ],
-            "filename": "providers/anizone.js",
-            "enabled": true,
-            "formats": [
-                "m3u8"
-            ],
-            "logo": "https://anizone.to/favicon.ico",
-            "contentLanguage": [
-                "te",
-                "en",
-                "hi",
-                "ta",
-                "ml",
-                "kn",
-                "ja"
-            ]
-        },
-        {
-            "id": "animepahe",
-            "name": "AnimePahe",
-            "description": "AnimePahe (Sub/Dub)",
-            "version": "1.0.1",
-            "author": "Nuvio Team",
-            "supportedTypes": [
-                "movie",
-                "tv"
-            ],
-            "filename": "providers/animepahe.js",
-            "enabled": true,
-            "hasSettings": true,
-            "formats": [
-                "m3u8"
-            ],
-            "logo": "https://www.google.com/s2/favicons?domain=animepahe.ru&sz=128",
-            "contentLanguage": [
-                "te",
-                "en",
-                "hi",
-                "ta",
-                "ml",
-                "kn",
-                "ja"
-            ]
-        },
-        {
-            "id": "hianime",
-            "name": "HiAnime",
-            "description": "HiAnime multi-server anime streaming with real-time mapping and subtitles",
-            "version": "1.0.0",
-            "author": "Nuvio Team",
-            "supportedTypes": [
-                "movie",
-                "tv"
-            ],
-            "filename": "providers/hianime.js",
-            "enabled": true,
-            "hasSettings": true,
-            "formats": [
-                "m3u8"
-            ],
-            "logo": "https://www.google.com/s2/favicons?domain=hianime.to&sz=128",
-            "contentLanguage": [
-                "te",
-                "en",
-                "hi",
-                "ta",
-                "ml",
-                "kn",
-                "ja"
-            ]
-        },
-        {
-            "id": "vidnest-anime",
-            "name": "VidnestAnime",
-            "description": "Vidnest anime streaming with TMDB→AniList mapping and 5 servers (hindi, satoru, miko, pahe, anya)",
-            "version": "1.0.0",
-            "author": "Nuvio Team",
-            "supportedTypes": [
-                "movie",
-                "tv"
-            ],
-            "filename": "providers/vidnest-anime.js",
-            "enabled": true,
-            "formats": [
-                "m3u8"
-            ],
-            "logo": "https://vidnest.fun/favicon.ico",
-            "contentLanguage": [
-                "te",
-                "en",
-                "hi",
-                "ja",
-                "ta",
-                "ml",
-                "kn"
-            ],
-            "limited": true,
-            "notes": "Automatically maps TMDB IDs to AniList. Supports sub/dub."
         },
         {
             "id": "ls2allanimes",
@@ -463,13 +252,7 @@
             ],
             "logo": "https://www.google.com/s2/favicons?domain=ls2allanimes.fun&sz=128",
             "contentLanguage": [
-                "te",
-                "hi",
-                "ta",
-                "ml",
-                "en",
-                "ja",
-                "kn"
+                "te"
             ]
         },
         {
@@ -488,16 +271,7 @@
             ],
             "logo": "https://www.google.com/s2/favicons?domain=einthusan.tv&sz=128",
             "contentLanguage": [
-                "te",
-                "hi",
-                "ta",
-                "ml",
-                "kn",
-                "bn",
-                "mr",
-                "pa",
-                "en",
-                "ja"
+                "te"
             ]
         },
         {
@@ -518,13 +292,7 @@
             ],
             "logo": "https://www.google.com/s2/favicons?domain=moviesdrives.my&sz=128",
             "contentLanguage": [
-                "te",
-                "en",
-                "hi",
-                "ta",
-                "ml",
-                "kn",
-                "ja"
+                "te"
             ]
         },
         {
@@ -545,13 +313,7 @@
             ],
             "logo": "https://www.google.com/s2/favicons?domain=4khdhub.click&sz=128",
             "contentLanguage": [
-                "te",
-                "en",
-                "hi",
-                "ta",
-                "ml",
-                "kn",
-                "ja"
+                "te"
             ]
         },
         {
@@ -572,13 +334,7 @@
             ],
             "logo": "https://www.google.com/s2/favicons?domain=new6.hdhub4u.fo&sz=128",
             "contentLanguage": [
-                "te",
-                "en",
-                "hi",
-                "ta",
-                "ml",
-                "kn",
-                "ja"
+                "te"
             ]
         },
         {
@@ -599,13 +355,7 @@
             ],
             "logo": "https://www.google.com/s2/favicons?domain=multimovies.garden&sz=128",
             "contentLanguage": [
-                "te",
-                "en",
-                "hi",
-                "ta",
-                "ml",
-                "kn",
-                "ja"
+                "te"
             ]
         },
         {
@@ -626,13 +376,7 @@
             ],
             "logo": "https://www.google.com/s2/favicons?domain=toonstream.us&sz=128",
             "contentLanguage": [
-                "te",
-                "en",
-                "hi",
-                "ja",
-                "ta",
-                "ml",
-                "kn"
+                "te"
             ]
         },
         {
@@ -653,13 +397,7 @@
             ],
             "logo": "",
             "contentLanguage": [
-                "te",
-                "en",
-                "hi",
-                "ta",
-                "ml",
-                "kn",
-                "ja"
+                "te"
             ]
         },
         {
@@ -680,13 +418,7 @@
             ],
             "logo": "",
             "contentLanguage": [
-                "te",
-                "en",
-                "hi",
-                "ta",
-                "ml",
-                "kn",
-                "ja"
+                "te"
             ]
         },
         {
@@ -708,41 +440,7 @@
             ],
             "logo": "",
             "contentLanguage": [
-                "te",
-                "ja",
-                "en",
-                "hi",
-                "ta",
-                "ml",
-                "kn"
-            ]
-        },
-        {
-            "id": "kurage",
-            "name": "Kurage",
-            "description": "Kurage.live anime streaming with tRPC API and multi-server proxy support",
-            "version": "1.0.0",
-            "author": "Chole Bhature",
-            "supportedTypes": [
-                "anime",
-                "movie",
-                "tv"
-            ],
-            "filename": "providers/kurage.js",
-            "enabled": true,
-            "formats": [
-                "mp4",
-                "m3u8"
-            ],
-            "logo": "https://kurage.live/favicon.ico",
-            "contentLanguage": [
-                "te",
-                "ja",
-                "en",
-                "hi",
-                "ta",
-                "ml",
-                "kn"
+                "te"
             ]
         },
         {
@@ -763,13 +461,7 @@
             ],
             "logo": "",
             "contentLanguage": [
-                "te",
-                "en",
-                "hi",
-                "ta",
-                "ml",
-                "kn",
-                "ja"
+                "te"
             ]
         }
     ]

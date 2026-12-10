@@ -1,58 +1,47 @@
 {
-  "name": "Telugu #1 & Multi-Audio Dubbed Stremio / Nuvio Addon Config",
+  "name": "Telugu Audio Only Stremio / Nuvio Addon Config",
   "stremioAddonManifest": "https://raw.githubusercontent.com/241fa18462-Tarun/telugu-audio-streaming/main/stremio/manifest.json",
   "nuvioPluginManifest": "https://raw.githubusercontent.com/241fa18462-Tarun/telugu-audio-streaming/main/nuvio/manifest.json",
   "cloudstreamRepo": "https://raw.githubusercontent.com/241fa18462-Tarun/telugu-audio-streaming/main/cloudstream/repo.json",
   "audioPreferences": {
     "primaryLanguage": "te",
     "languagePriority": [
-      "te",
-      "hi",
-      "ta",
-      "ml",
-      "kn",
-      "en",
-      "ja"
+      "te"
     ],
-    "includeMultiAudio": true,
-    "includeDualAudio": true,
-    "includeAllAudio": true,
-    "excludeLanguages": [],
+    "requiredLanguages": [
+      "te"
+    ],
+    "includeMultiAudio": false,
+    "includeDualAudio": false,
+    "includeAllAudio": false,
     "aiostreamsSortOrder": [
       "language:telugu",
       "regex:(?i)\\b(telugu|tel|\\bte\\b)\\b",
-      "regex:(?i)\\b(multi[-\\s]?audio|dual[-\\s]?audio|multi[-\\s]?lang)\\b",
-      "language:hindi",
-      "language:tamil",
-      "language:malayalam",
-      "language:kannada",
-      "language:english",
-      "language:japanese",
       "resolution",
       "quality"
     ]
   },
   "catalogAddons": [
     {
-      "name": "Telugu & Multi-Audio Hub (Repo Addon)",
+      "name": "Telugu Audio Only Hub (Repo Addon)",
       "type": "catalog",
       "manifestUrl": "https://raw.githubusercontent.com/241fa18462-Tarun/telugu-audio-streaming/main/stremio/manifest.json",
-      "languages": ["te", "hi", "ta", "ml", "kn", "en", "ja"],
-      "notes": "Static Stremio/Nuvio catalog addon hosted directly in this repository"
+      "languages": ["te"],
+      "notes": "Static Stremio/Nuvio Telugu-only catalog addon hosted directly in this repository"
     },
     {
       "name": "IndiaStreams",
       "type": "catalog",
       "manifestUrl": "https://indiastreams.rdata.in/manifest.json",
-      "languages": ["te", "hi", "ta", "ml", "kn"],
-      "notes": "Trending and new Indian OTT releases across Telugu and multi-language regional catalogs"
+      "languages": ["te"],
+      "notes": "Enable Telugu catalog only"
     },
     {
       "name": "Stremio South Indian Movies",
       "type": "catalog",
       "repoUrl": "https://github.com/gauthumj/Stremio-South-Indian-Movies-Addon",
-      "languages": ["te", "ta", "ml"],
-      "notes": "Dedicated TMDB catalog for Telugu, Tamil, and Malayalam movies and shows"
+      "languages": ["te"],
+      "notes": "Dedicated TMDB catalog for Telugu movies and shows"
     }
   ],
   "streamAddons": [
@@ -62,35 +51,35 @@
       "manifestUrl": "https://aiostreams.elfhosted.com/manifest.json",
       "configureUrl": "https://aiostreams.elfhosted.com/configure",
       "wraps": ["Torrentio", "MediaFusion", "Comet", "WebStreamr"],
-      "notes": "Set Preferred Languages = Telugu first, followed by Multi-Audio, Hindi, Tamil, Malayalam, Kannada, English, Japanese; never exclude other audio so all dubbed packs appear"
+      "notes": "Set Required / Preferred Language = Telugu (te) only; exclude non-Telugu-only streams"
     },
     {
       "name": "Torrentio",
       "type": "streams",
       "manifestUrl": "https://torrentio.strem.fun/manifest.json",
       "configureUrl": "https://torrentio.strem.fun/configure",
-      "notes": "Enable all audio languages and prioritize Telugu / Multi-Audio in sorting"
+      "notes": "Filter / prioritize Telugu (te) audio streams only"
     },
     {
       "name": "MediaFusion (ElfHosted)",
       "type": "streams-catalog",
       "manifestUrl": "https://mediafusion.elfhosted.com/manifest.json",
       "configureUrl": "https://mediafusion.elfhosted.com/configure",
-      "notes": "Enable Telugu + Indian/South Indian catalogs and multi-audio streams in configuration before clicking Install"
+      "notes": "Enable Telugu catalog and Telugu audio streams only"
     },
     {
       "name": "Comet (ElfHosted)",
       "type": "streams",
       "manifestUrl": "https://comet.elfhosted.com/manifest.json",
       "configureUrl": "https://comet.elfhosted.com/configure",
-      "notes": "Set Telugu as #1 preferred language and keep Multi-Audio and all other languages enabled"
+      "notes": "Set Telugu (te) only in language preferences"
     },
     {
       "name": "WebStreamr",
       "type": "direct-http",
       "manifestUrl": "https://webstreamr.hayd.uk/manifest.json",
       "configureUrl": "https://webstreamr.hayd.uk/configure",
-      "notes": "Direct .mp4 / .m3u8 HTTP links including multi-audio Indian servers"
+      "notes": "Direct .mp4 / .m3u8 HTTP links filtered for Telugu audio"
     }
   ]
 }

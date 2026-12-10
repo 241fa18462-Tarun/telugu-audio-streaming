@@ -1,8 +1,8 @@
 {
-    "name":  "Telugu Dubbed Movies, Series \u0026 Anime Repo",
-    "description":  "Curated CloudStream repository focused on Telugu audio dubbed movies, web series, and Telugu-dubbed anime.",
-    "manifestVersion":  1,
-    "pluginLists":  [
-                        "https://raw.githubusercontent.com/241fa18462-Tarun/telugu-audio-streaming/main/cloudstream/plugins.json"
-                    ]
+    "name": "Telugu Audio Only Repo",
+    "description": "Curated CloudStream repository for Telugu (te) audio movies, series, and Telugu-dubbed anime only.",
+    "manifestVersion": 1,
+    "pluginLists": [
+        "https://raw.githubusercontent.com/241fa18462-Tarun/telugu-audio-streaming/main/cloudstream/plugins.json"
+    ]
 }

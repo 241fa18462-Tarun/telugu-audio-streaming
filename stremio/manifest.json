@@ -1,8 +1,8 @@
 {
-  "id": "org.telugu.multiaudio.hub",
-  "version": "1.0.0",
-  "name": "Telugu #1 & Multi-Audio Hub",
-  "description": "Curated Telugu-first and all multi-audio dubbed movies and series catalog for Stremio and Nuvio.",
+  "id": "org.telugu.audio.only.hub",
+  "version": "1.1.0",
+  "name": "Telugu Audio Only Hub",
+  "description": "Curated Telugu (te) audio only movies and series catalog for Stremio and Nuvio.",
   "logo": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/MoviesDrive.png",
   "resources": [
     "catalog"
@@ -17,13 +17,13 @@
   "catalogs": [
     {
       "type": "movie",
-      "id": "telugu-multi-audio",
-      "name": "Telugu & Multi-Audio Movies"
+      "id": "telugu-only-movies",
+      "name": "Telugu Audio Only Movies"
     },
     {
       "type": "series",
-      "id": "telugu-multi-audio-series",
-      "name": "Telugu & Multi-Audio Series"
+      "id": "telugu-only-series",
+      "name": "Telugu Audio Only Series"
     }
   ],
   "behaviorHints": {
