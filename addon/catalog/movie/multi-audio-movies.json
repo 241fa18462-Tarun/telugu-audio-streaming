@@ -1,0 +1,60 @@
+{
+    "metas":  [
+                  {
+                      "id":  "tt10698680",
+                      "type":  "movie",
+                      "name":  "K.G.F: Chapter 2",
+                      "poster":  "https://images.metahub.space/poster/medium/tt10698680/img",
+                      "description":  "Multi-Audio (Telugu Dub Available)"
+                  },
+                  {
+                      "id":  "tt15327088",
+                      "type":  "movie",
+                      "name":  "Kantara",
+                      "poster":  "https://images.metahub.space/poster/medium/tt15327088/img",
+                      "description":  "Multi-Audio (Telugu Dub Available)"
+                  },
+                  {
+                      "id":  "tt9179430",
+                      "type":  "movie",
+                      "name":  "Vikram",
+                      "poster":  "https://images.metahub.space/poster/medium/tt9179430/img",
+                      "description":  "Multi-Audio (Telugu Dub Available)"
+                  },
+                  {
+                      "id":  "tt15654328",
+                      "type":  "movie",
+                      "name":  "Leo",
+                      "poster":  "https://images.metahub.space/poster/medium/tt15654328/img",
+                      "description":  "Multi-Audio (Telugu Dub Available)"
+                  },
+                  {
+                      "id":  "tt11663228",
+                      "type":  "movie",
+                      "name":  "Jailer",
+                      "poster":  "https://images.metahub.space/poster/medium/tt11663228/img",
+                      "description":  "Multi-Audio (Telugu Dub Available)"
+                  },
+                  {
+                      "id":  "tt1630029",
+                      "type":  "movie",
+                      "name":  "Avatar: The Way of Water",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1630029/img",
+                      "description":  "Multi-Audio (Telugu Dub Available)"
+                  },
+                  {
+                      "id":  "tt4154796",
+                      "type":  "movie",
+                      "name":  "Avengers: Endgame",
+                      "poster":  "https://images.metahub.space/poster/medium/tt4154796/img",
+                      "description":  "Multi-Audio (Telugu Dub Available)"
+                  },
+                  {
+                      "id":  "tt10872600",
+                      "type":  "movie",
+                      "name":  "Spider-Man: No Way Home",
+                      "poster":  "https://images.metahub.space/poster/medium/tt10872600/img",
+                      "description":  "Multi-Audio (Telugu Dub Available)"
+                  }
+              ]
+}

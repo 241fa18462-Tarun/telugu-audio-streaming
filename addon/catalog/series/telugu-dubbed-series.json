@@ -1,0 +1,46 @@
+{
+    "metas":  [
+                  {
+                      "id":  "tt9544034",
+                      "type":  "series",
+                      "name":  "The Family Man",
+                      "poster":  "https://images.metahub.space/poster/medium/tt9544034/img",
+                      "description":  "Multi-Audio (Telugu Dub Available)"
+                  },
+                  {
+                      "id":  "tt15477488",
+                      "type":  "series",
+                      "name":  "Farzi",
+                      "poster":  "https://images.metahub.space/poster/medium/tt15477488/img",
+                      "description":  "Multi-Audio (Telugu Dub Available)"
+                  },
+                  {
+                      "id":  "tt6473300",
+                      "type":  "series",
+                      "name":  "Mirzapur",
+                      "poster":  "https://images.metahub.space/poster/medium/tt6473300/img",
+                      "description":  "Multi-Audio (Telugu Dub Available)"
+                  },
+                  {
+                      "id":  "tt11912196",
+                      "type":  "series",
+                      "name":  "Rana Naidu",
+                      "poster":  "https://images.metahub.space/poster/medium/tt11912196/img",
+                      "description":  "Telugu \u0026 Multi-Audio Series"
+                  },
+                  {
+                      "id":  "tt10919420",
+                      "type":  "series",
+                      "name":  "Squid Game",
+                      "poster":  "https://images.metahub.space/poster/medium/tt10919420/img",
+                      "description":  "Multi-Audio (Telugu Dub Available)"
+                  },
+                  {
+                      "id":  "tt4574334",
+                      "type":  "series",
+                      "name":  "Stranger Things",
+                      "poster":  "https://images.metahub.space/poster/medium/tt4574334/img",
+                      "description":  "Multi-Audio (Telugu Dub Available)"
+                  }
+              ]
+}

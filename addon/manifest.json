@@ -1,0 +1,43 @@
+{
+    "id":  "com.tarun.teluguaudio.addon",
+    "version":  "1.0.0",
+    "name":  "Telugu #1 \u0026 Multi-Audio Dubbed Catalog",
+    "description":  "Stremio \u0026 Nuvio catalog addon for Telugu audio, Telugu-dubbed movies, multi-audio series, and Telugu-dubbed anime.",
+    "resources":  [
+                      "catalog"
+                  ],
+    "types":  [
+                  "movie",
+                  "series",
+                  "anime"
+              ],
+    "idPrefixes":  [
+                       "tt"
+                   ],
+    "catalogs":  [
+                     {
+                         "type":  "movie",
+                         "id":  "telugu-dubbed-movies",
+                         "name":  "Telugu \u0026 Dubbed Movies"
+                     },
+                     {
+                         "type":  "movie",
+                         "id":  "multi-audio-movies",
+                         "name":  "Multi-Audio Blockbusters (Telugu #1)"
+                     },
+                     {
+                         "type":  "series",
+                         "id":  "telugu-dubbed-series",
+                         "name":  "Telugu \u0026 Multi-Audio Web Series"
+                     },
+                     {
+                         "type":  "anime",
+                         "id":  "telugu-dubbed-anime",
+                         "name":  "Telugu-Dubbed \u0026 Multi-Audio Anime"
+                     }
+                 ],
+    "behaviorHints":  {
+                          "configurable":  false,
+                          "configurationRequired":  false
+                      }
+}
